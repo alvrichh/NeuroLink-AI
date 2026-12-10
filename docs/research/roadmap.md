@@ -9,7 +9,7 @@
 | **IS-00** Fundamentos | Revisión bibliográfica, licencias y protocolo de lenguaje interior | Delimitación y datasets reproducibles |
 | **NPF-01** Firewall software | Máquina de estados de privacidad, permisos y bloqueos | Sin envío de texto no autorizado en pruebas |
 | **IS-01** EEG de cuatro palabras | Clasificador sobre Nieto2022 | Balanced accuracy/macro-F1, controles, sesiones reservadas |
-| **IS-02** Generalización | Cambios entre sesiones y personas, control de artefactos | Resultados honestos por sujeto/sesión y fallos |
+| **IS-02** Generalización | Cambios entre sesiones y personas, control de artefactos ([borrador del plan, sin ejecutar](is02-plan.md)) | Resultados honestos por sujeto/sesión y fallos |
 | **NPF-02** Detectar intención | Protocolo separado: activar vs pensar privadamente | Falsos desbloqueos/h, falsos negativos, revisión ética |
 | **IS-03** Lenguaje más natural | Estudiar secuencias/vocabulario si es viable | Evidencia independiente antes de afirmaciones |
 | **AI-01** Comunicación | Hipótesis lingüística local → confirmación → IA | Solo texto voluntariamente aprobado |

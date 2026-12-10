@@ -18,7 +18,7 @@ export function HomePage({ locale }: { locale: Locale }) {
     <>
       <main id="main">
       <Hero t={t.hero} common={t.common} />
-      <ResearchPages locale={locale} home />
+      <ResearchPages locale={locale} />
       <Vision t={t.vision} {...shared} />
       <Privacy t={t.privacy} common={t.common} locale={locale} />
       <Research t={t.research} {...shared} />

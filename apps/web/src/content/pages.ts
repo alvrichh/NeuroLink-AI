@@ -1,11 +1,13 @@
 import type { Locale } from "./links";
 import type { PageId } from "./routes";
-type Article = { title: string; lead: string; tag: string; sections: {title: string; text: string}[]; columns: string[]; rows: string[][] };
+type Article = { title: string; lead: string; summary: string; updated: string; tag: string; sections: {title: string; text: string}[]; columns: string[]; rows: string[][] };
 export const articles: Record<Locale, Record<PageId, Article>> = {
   "es": {
     "experiments": {
       "title": "Experimentos y resultados",
       "lead": "Un registro de lo que hemos ejecutado, lo que los datos permiten afirmar y las preguntas que siguen abiertas.",
+      "summary": "IS-01: resultados reales, controles y reproducción. 26,5 % de exactitud equilibrada; sin evidencia de mejora sobre el azar.",
+      "updated": "2026-12-10",
       "tag": "IS-01 · EEG real · piloto ejecutado",
       "sections": [
         {
@@ -69,6 +71,8 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
     "innerSpeech": {
       "title": "Hablar conmigo o hablar a la IA",
       "lead": "La misma palabra puede ser un pensamiento privado o un mensaje dirigido a alguien. Queremos investigar esa diferencia sin confundir reconocimiento con consentimiento.",
+      "summary": "Hablar conmigo mismo o dirigirme a la IA. Qué queremos distinguir, cómo medirlo y qué sigue pendiente.",
+      "updated": "2026-11-13",
       "tag": "NPF-02 · propuesta · sin ejecutar",
       "sections": [
         {
@@ -131,6 +135,8 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
     "dreams": {
       "title": "Sueños y consciencia",
       "lead": "Qué sabemos sobre experiencias generadas por el cerebro y qué falta para hablar de experiencias programables.",
+      "summary": "Sueños lúcidos, percepción y experiencias simuladas: evidencia publicada, límites e hipótesis.",
+      "updated": "2026-11-13",
       "tag": "Revisión de literatura · no es un resultado de NeuroLink AI",
       "sections": [],
       "columns": [],
@@ -141,6 +147,8 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
     "experiments": {
       "title": "Experiments and results",
       "lead": "A record of what we have run, what the data supports and which questions remain open.",
+      "summary": "IS-01: real results, controls and reproduction. 26.5% balanced accuracy; no evidence of above-chance performance.",
+      "updated": "2026-12-10",
       "tag": "IS-01 · real EEG · completed pilot",
       "sections": [
         {
@@ -204,6 +212,8 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
     "innerSpeech": {
       "title": "Talking to myself or to an AI",
       "lead": "The same word can be a private thought or a message addressed to someone. We want to investigate that difference without confusing recognition with consent.",
+      "summary": "Talking to myself or addressing an AI. What we aim to distinguish, how to measure it and what remains untested.",
+      "updated": "2026-11-13",
       "tag": "NPF-02 · proposal · not executed",
       "sections": [
         {
@@ -266,6 +276,8 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
     "dreams": {
       "title": "Dreams and consciousness",
       "lead": "What we know about brain-generated experiences and what remains unproven about programmable experiences.",
+      "summary": "Lucid dreams, perception and simulated experiences: published evidence, limits and hypotheses.",
+      "updated": "2026-11-13",
       "tag": "Literature review · not a NeuroLink AI result",
       "sections": [],
       "columns": [],

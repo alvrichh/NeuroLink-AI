@@ -26,6 +26,10 @@ export const repoPaths = {
     en: "docs/en/technical/inner-speech-protocol.md",
     es: "docs/technical/inner-speech-protocol.md",
   },
+  is02: {
+    en: "docs/en/research/is02-plan.md",
+    es: "docs/research/is02-plan.md",
+  },
   datasets: {
     en: "docs/en/research/inner-speech-datasets.md",
     es: "docs/research/inner-speech-datasets.md",

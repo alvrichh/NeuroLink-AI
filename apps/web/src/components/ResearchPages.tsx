@@ -1,18 +1,38 @@
-import { pageIds, pageLabels, pagePath } from "@/content/routes";
 import type { Locale } from "@/content";
+import { articles } from "@/content/pages";
+import { pageIds, pageLabels, pagePath, type PageId } from "@/content/routes";
 import { withBase } from "@/lib/site";
+import { ArrowRight } from "./icons";
 
-const summaries = {
-  es: ["IS-01: resultados reales, controles y reproducción. 26,5 % de acierto equilibrado; sin evidencia de mejora sobre el azar.", "Hablar conmigo mismo o dirigirme a la IA. Qué queremos distinguir, cómo medirlo y qué sigue pendiente.", "Sueños lúcidos, percepción y experiencias simuladas: evidencia publicada, límites e hipótesis."],
-  en: ["IS-01: real results, controls and reproduction. 26.5% balanced accuracy; no evidence of above-chance performance.", "Talking to myself or addressing an AI. What we aim to distinguish, how to measure it and what remains untested.", "Lucid dreams, perception and simulated experiences: published evidence, limits and hypotheses."],
+const copy = {
+  en: { eyebrow: "Explore the project", title: "From questions to evidence." },
+  es: { eyebrow: "Explora el proyecto", title: "De las preguntas a la evidencia." },
 };
-export function ResearchPages({ locale, home = false }: { locale: Locale; home?: boolean }) {
-  return <section id="explore" className="section" aria-labelledby="explore-title"><div className="frame"><div className="wrap">
-    <p className="t-mono">{locale === "es" ? "Explora el proyecto" : "Explore the project"}</p>
-    <h2 id="explore-title" className="t-heading mt-5">{locale === "es" ? "De las preguntas a la evidencia." : "From questions to evidence."}</h2>
-    <div className="mt-7 grid gap-6 md:grid-cols-3">{pageIds.map((id, i) => <article id={home && id === "dreams" ? "dreams" : undefined} className="card p-6" key={id}>
-      <h3 className="t-heading"><a className="link" href={withBase(pagePath(id, locale))}>{pageLabels[locale][id]} →</a></h3>
-      <p className="t-small mt-5">{summaries[locale][i]}</p>
-    </article>)}</div>
-  </div></div></section>;
+
+/** Three doors into the research pages. `current` leaves out the open page. */
+export function ResearchPages({ locale, current }: { locale: Locale; current?: PageId }) {
+  const t = copy[locale];
+  return (
+    <section id="explore" className="section explore" aria-labelledby="explore-title">
+      <div className="frame"><div className="wrap">
+        <p className="explore__tag">{t.eyebrow}</p>
+        <h2 id="explore-title" className="t-heading mt-5">{t.title}</h2>
+        <ul className="explore__grid">
+          {pageIds.filter((id) => id !== current).map((id) => {
+            const article = articles[locale][id];
+            return (
+              <li key={id}>
+                <a className="explore__card card card-lift" href={withBase(pagePath(id, locale))}>
+                  <span className="explore__tag">{article.tag}</span>
+                  <span className="explore__name">{pageLabels[locale][id]}</span>
+                  <span className="explore__summary">{article.summary}</span>
+                  <span className="explore__go" aria-hidden="true"><ArrowRight size={18} /></span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </div></div>
+    </section>
+  );
 }

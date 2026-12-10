@@ -11,6 +11,7 @@ import { brand } from "@/styles/brand/tokens";
 import { Navigation } from "./Navigation";
 import { RevealObserver } from "./RevealObserver";
 import "@/styles/globals.css";
+import "@/styles/research.css";
 
 /**
  * Runs before first paint. Motion is enabled only when the visitor has not
