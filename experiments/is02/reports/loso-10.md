@@ -47,7 +47,7 @@ the unweighted mean of the ten per-participant balanced accuracies.
 | Exploratory: inner / EEG, per-participant standardization | 2228 | 26.34% | 26.25% | 0.2627 | — |
 
 Primary null distribution: mean 24.97%, 95th percentile 26.38%; observed 26.31%.
-The training-majority baseline scores exactly 25%.
+The training-majority baseline scores 24.92% (mean of participants).
 
 ### Reading, as fixed in the plan
 
@@ -57,9 +57,11 @@ The training-majority baseline scores exactly 25%.
   above chance and three participants score below 25%.
 - **Cue-window control: p = 0.01.** EEG taken *while the visual cue is on screen*
   classifies the word above chance across participants (27.82%). This is a descriptive
-  control, tested with 199 permutations and no multiplicity correction. It indicates that
-  stimulus-driven visual activity is separable in this dataset, which is exactly the shortcut
-  any future above-chance action-window result would have to be distinguished from.
+  control, tested with 199 permutations and no multiplicity correction. The cue is an arrow
+  pointing in the direction to be imagined. The result shows stimulus-locked activity that
+  separates the four directions; whether it is a visual response or eye movement was not
+  tested (no EOG classifier was run on the cue window). It is the kind of shortcut any future
+  above-chance action-window result would have to be distinguished from.
 - **EOG and EMG controls** are not above chance (p = 0.91 and 0.38).
 - Excluding participant 3 or standardizing each participant with their own unlabeled
   data changes the score by less than 0.2 points. Neither was tested.
@@ -79,7 +81,7 @@ The training-majority baseline scores exactly 25%.
 | sub-09 | 238 | 19.61% |
 | sub-10 | 239 | 26.33% |
 
-Range 19.61%–30.50%. Ten people from one laboratory do not support a population
+Range 19.61%–30.50%. Ten people from one dataset do not support a population
 confidence interval, and individual participants scoring above 25% are not findings.
 
 ## Primary confusion matrix
@@ -101,8 +103,8 @@ worse than no model and must not gate anything.
 
 The IS-01 heuristic (95th-percentile thresholds fitted on training trials) was carried over
 unchanged. Across people it breaks down: with thresholds set by the other nine
-participants, **no trial** of sub-02 or sub-05 is retained and only 19% of sub-01's, because
-signal amplitude differs between people more than within them. The retained-trial scores in
+participants, **no trial** of sub-02 or sub-05 is retained and only 19% of sub-01's. The cause
+was not examined. The retained-trial scores in
 the JSON are therefore not interpretable and are not summarized here. A participant-aware
 artifact procedure would be a new, separately planned analysis.
 

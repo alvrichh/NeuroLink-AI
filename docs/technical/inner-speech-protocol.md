@@ -2,7 +2,7 @@
 
 **Estado IS-02 (2026-12-10): ejecutado.** Leave-one-subject-out con diez participantes, el pipeline de IS-01 sin cambios y un plan congelado de antemano: exactitud equilibrada media 26,31 %, p=0,06 por permutación (999 permutaciones). Sin evidencia de transferencia entre personas. [Informe](../../experiments/is02/reports/loso-10.md).
 
-**Estado IS-01 (2026-11-12):** piloto ejecutado con EEG real de un participante y tres sesiones (200 ensayos de habla interna). Balanced accuracy agrupada 26,5 %, macro-F1 0,2637; permutación de la media por sesión p=0,46 (199 permutaciones). Sin evidencia de mejora sobre el azar. Generalización entre participantes y validación del firewall neuronal pendientes.
+**Estado IS-01 (2026-11-12):** piloto ejecutado con EEG real de un participante y tres sesiones (200 ensayos de habla interna). Balanced accuracy agrupada 26,5 %, macro-F1 0,2637; permutación de la media por sesión p=0,46 (199 permutaciones). Sin evidencia de mejora sobre el azar. La generalización entre participantes se evaluó después en IS-02 (arriba); la validación del firewall neuronal sigue pendiente.
 
 [Implementación reproducible](../../experiments/is01/README.md) · [Resultados y limitaciones](../../experiments/is01/reports/pilot-sub01.md).
 [English](../en/technical/inner-speech-protocol.md)

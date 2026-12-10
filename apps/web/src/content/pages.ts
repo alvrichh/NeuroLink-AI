@@ -5,7 +5,7 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
   "es": {
     "experiments": {
       "title": "Experimentos y resultados",
-      "lead": "Un registro de lo que hemos ejecutado, lo que los datos permiten afirmar y las preguntas que siguen abiertas. Hasta ahora, ningún análisis supera el azar.",
+      "lead": "Un registro de lo que hemos ejecutado, lo que los datos permiten afirmar y las preguntas que siguen abiertas. Hasta ahora, ningún análisis del habla interna muestra evidencia por encima del azar.",
       "summary": "Dos análisis reales de EEG público. IS-02, con diez participantes: 26,31 % y p = 0,06. Sin evidencia de rendimiento superior al azar.",
       "updated": "2026-12-10",
       "tag": "IS-01 · IS-02 · EEG real · ejecutados",
@@ -28,11 +28,11 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
         },
         {
           "title": "IS-02: entre participantes",
-          "text": "Ejecutado el 10 de diciembre de 2026 con el plan congelado de antemano. Mismo pipeline que el piloto, sin ajustes; cada uno de los diez participantes de Nieto2022 se predijo con un modelo ajustado solo con los otros nueve. Media de la exactitud equilibrada: 26,31 % frente al 25 % del azar; p = 0,06 con 999 permutaciones, por encima del umbral de 0,05 fijado antes de ejecutar. No hay evidencia de que este baseline se transfiera entre personas. El control con EEG de la ventana de la pista visual sí clasificó por encima del azar (27,82 %, p = 0,01, descriptivo): la actividad visual provocada por el estímulo es separable y es el atajo que habría que descartar ante cualquier resultado positivo futuro."
+          "text": "Ejecutado el 10 de diciembre de 2026 con el plan congelado de antemano. Mismo pipeline que el piloto, sin ajustes; cada uno de los diez participantes de Nieto2022 se predijo con un modelo ajustado solo con los otros nueve. Media de la exactitud equilibrada: 26,31 % frente al 25 % del azar; p = 0,06 con 999 permutaciones, por encima del umbral de 0,05 fijado antes de ejecutar. No hay evidencia de que este baseline se transfiera entre personas. El control con EEG de la ventana de la pista visual sí clasificó por encima del azar (27,82 %, p = 0,01, descriptivo). La pista es una flecha; es actividad ligada al estímulo cuyo origen (respuesta visual o movimiento ocular) no se contrastó, y el tipo de atajo que habría que descartar ante cualquier resultado positivo futuro."
         },
         {
           "title": "Qué sigue",
-          "text": "Dos baselines lineales fijos no han mostrado decodificación por encima del azar. El siguiente paso no es probar modelos hasta que alguno funcione: cualquier análisis nuevo necesita su propio plan congelado, un control explícito del atajo visual y un tratamiento de artefactos que funcione entre personas, porque el umbral heredado del piloto descartó todos los ensayos de dos participantes. Distinguir habla privada de habla dirigida a la IA (NPF-02) sigue necesitando datos propios con revisión ética."
+          "text": "Un único pipeline lineal fijo, evaluado de dos formas, no ha mostrado evidencia de decodificación del habla interna por encima del azar. El siguiente paso no es probar modelos hasta que alguno funcione: cualquier análisis nuevo necesita su propio plan congelado, un control explícito del atajo visual y un tratamiento de artefactos que funcione entre personas, porque el umbral heredado del piloto descartó todos los ensayos de dos participantes (causa sin examinar). Distinguir habla privada de habla dirigida a la IA (NPF-02) sigue necesitando datos propios con revisión ética."
         },
         {
           "title": "Cómo reproducirlo",
@@ -120,7 +120,7 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
   "en": {
     "experiments": {
       "title": "Experiments and results",
-      "lead": "A record of what we have run, what the data supports and which questions remain open. So far, no analysis beats chance.",
+      "lead": "A record of what we have run, what the data supports and which questions remain open. So far, no inner-speech analysis shows evidence above chance.",
       "summary": "Two real analyses of public EEG. IS-02, ten participants: 26.31% and p = 0.06. No evidence of above-chance performance.",
       "updated": "2026-12-10",
       "tag": "IS-01 · IS-02 · real EEG · executed",
@@ -143,11 +143,11 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
         },
         {
           "title": "IS-02: across participants",
-          "text": "Executed on 10 December 2026 under a plan frozen in advance. Same pipeline as the pilot, with no tuning; each of the ten Nieto2022 participants was predicted by a model fitted only on the other nine. Mean balanced accuracy: 26.31% against 25% chance; p = 0.06 with 999 permutations, above the 0.05 threshold fixed before the run. There is no evidence that this baseline transfers across people. The control using EEG from the visual-cue window did classify above chance (27.82%, p = 0.01, descriptive): stimulus-driven visual activity is separable, and it is the shortcut any future positive result would have to rule out."
+          "text": "Executed on 10 December 2026 under a plan frozen in advance. Same pipeline as the pilot, with no tuning; each of the ten Nieto2022 participants was predicted by a model fitted only on the other nine. Mean balanced accuracy: 26.31% against 25% chance; p = 0.06 with 999 permutations, above the 0.05 threshold fixed before the run. There is no evidence that this baseline transfers across people. The control using EEG from the visual-cue window did classify above chance (27.82%, p = 0.01, descriptive). The cue is an arrow; this is stimulus-locked activity whose source (visual response or eye movement) was not tested, and the kind of shortcut any future positive result would have to rule out."
         },
         {
           "title": "What comes next",
-          "text": "Two fixed linear baselines have not shown above-chance decoding. The next step is not to try models until one works: any new analysis needs its own frozen plan, an explicit control for the visual shortcut and an artifact procedure that works across people, because the threshold inherited from the pilot rejected every trial of two participants. Telling private speech from speech addressed to an AI (NPF-02) still needs its own ethically reviewed data."
+          "text": "One fixed linear pipeline, evaluated two ways, has shown no evidence of decoding inner speech above chance. The next step is not to try models until one works: any new analysis needs its own frozen plan, an explicit control for the visual shortcut and an artifact procedure that works across people, because the threshold inherited from the pilot rejected every trial of two participants (cause not examined). Telling private speech from speech addressed to an AI (NPF-02) still needs its own ethically reviewed data."
         },
         {
           "title": "How to reproduce it",

@@ -54,3 +54,8 @@ function keys(value: unknown, path = "", out: string[] = []) {
 test("IS-02 copy has the same structure in both languages", () => {
   assert.deepEqual(keys(is02Copy.es), keys(is02Copy.en));
 });
+
+test("IS-02 ran the unchanged IS-01 pipeline", () => {
+  const pilot = JSON.parse(readFileSync(resolve(repoRoot, "experiments/is01/reports/pilot-sub01.json"), "utf8"));
+  assert.equal(report.source_sha256["baseline.py"], pilot.source_sha256);
+});

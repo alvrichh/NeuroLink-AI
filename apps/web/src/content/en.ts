@@ -30,7 +30,7 @@ export const en = {
     githubLong: "View on GitHub",
     newTab: "opens in a new tab",
     stage: "Research stage",
-    stageNote: "Two EEG baselines · no effect",
+    stageNote: "Two EEG evaluations · no evidence",
     conceptual: "Conceptual illustration",
     notData: "not recorded data",
     photograph: "Photograph",

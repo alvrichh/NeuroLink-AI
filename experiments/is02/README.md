@@ -1,6 +1,8 @@
 # IS-02 — leave-one-subject-out evaluation
 
 Frozen plan: [English](../../docs/en/research/is02-plan.md) · [Español](../../docs/research/is02-plan.md).
+[Executed results](reports/loso-10.md): mean balanced accuracy over ten held-out participants 26.31%,
+permutation p=0.06; no evidence of transfer across people.
 Scientific code only; nothing here is connected to the website, a network, the privacy gate or a device.
 
 `run.py` imports feature extraction, the model, scoring and the permutation shuffle from

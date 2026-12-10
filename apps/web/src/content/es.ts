@@ -32,7 +32,7 @@ export const es: Dictionary = {
     githubLong: "Ver en GitHub",
     newTab: "se abre en una pestaña nueva",
     stage: "Fase de investigación",
-    stageNote: "Dos baselines EEG · sin efecto",
+    stageNote: "Dos evaluaciones EEG · sin evidencia",
     conceptual: "Ilustración conceptual",
     notData: "no son datos registrados",
     photograph: "Fotografía",
