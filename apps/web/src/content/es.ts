@@ -32,7 +32,7 @@ export const es: Dictionary = {
     githubLong: "Ver en GitHub",
     newTab: "se abre en una pestaña nueva",
     stage: "Fase de investigación",
-    stageNote: "Piloto EEG ejecutado",
+    stageNote: "Dos baselines EEG · sin efecto",
     conceptual: "Ilustración conceptual",
     notData: "no son datos registrados",
     photograph: "Fotografía",
@@ -436,7 +436,7 @@ export const es: Dictionary = {
         input: "Épocas limpias",
         output: "Propuesta + incertidumbre",
         reference: "Modelos de base: LDA, regresión logística y SVM, evaluados en sesiones y sujetos reservados.",
-        statusNote: "Piloto IS-01 ejecutado: 26,5 % de acierto equilibrado, p = 0,46. Sin evidencia de mejora sobre el azar; evaluación entre sujetos pendiente.",
+        statusNote: "IS-01 (un participante): 26,5 %, p = 0,46. IS-02 (diez participantes, uno reservado cada vez): 26,31 %, p = 0,06. Sin evidencia de rendimiento superior al azar en ninguno.",
       },
       firewall: {
         label: "Firewall de privacidad",
@@ -708,7 +708,7 @@ export const es: Dictionary = {
         deliverable:
           "Clasificación en cuatro clases de palabras imaginadas en español con los registros de Nieto et al.; después, pruebas de generalización y de artefactos.",
         gate: "Exactitud equilibrada y macro-F1 en sujetos y sesiones reservados, con controles negativos.",
-        note: "Piloto IS-01 ejecutado: 26,5 % de acierto equilibrado, p = 0,46. Sin evidencia de mejora sobre el azar; evaluación entre sujetos pendiente.",
+        note: "IS-01 (un participante): 26,5 %, p = 0,46. IS-02 (diez participantes, uno reservado cada vez): 26,31 %, p = 0,06. Sin evidencia de rendimiento superior al azar en ninguno.",
       },
       {
         id: "NPF-01",

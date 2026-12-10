@@ -9,7 +9,7 @@
 | **IS-00** | Literature, datasets, licences and protocol | Reproducible documented specification |
 | **NPF-01** | Software privacy state-machine | No unapproved message output under tests |
 | **IS-01** | Four-class imagined Spanish words using Nieto2022 | Subject/session-held-out balanced accuracy, macro-F1, controls |
-| **IS-02** | Generalisation and artifact tests ([draft plan, not executed](is02-plan.md)) | Participant-level errors and negative controls |
+| **IS-02** | Generalisation and artifact tests ([frozen plan](is02-plan.md), [executed: no evidence of transfer](../../../experiments/is02/reports/loso-10.md)) | Participant-level errors and negative controls |
 | **NPF-02** | Distinguish intentional message activation from private thought | Separate ethically reviewed data, false unlocks/hour |
 | **IS-03** | Explore natural-language sequences only with evidence | Independent controlled validation |
 | **AI-01** | Confirmed candidate → local assistant | Provenance, user permission and cancellation tests |

@@ -1,0 +1,5778 @@
+{
+  "status": "REAL_EEG_EXECUTED",
+  "seed": 20261210,
+  "dataset": {
+    "dataset": "ds003626",
+    "version": "2.1.2",
+    "commit": "d96743351ae4e5d0ee7a1384320ea8d52a2ce698",
+    "license": "CC0",
+    "notes": [
+      "Sizes and MD5 hashes are the git-annex keys of the pinned commit; each S3 versionId is the object version whose size and ETag equal that key.",
+      "The three sub-01 entries are byte-identical to experiments/is01/dataset-lock.json.",
+      "sub-03/ses-01: the dataset authors report that the participant performed the visualized condition instead of inner speech for trials 80-119 (0-based, session order). Source: N-Nieto/Inner_Speech_Dataset, Python_Processing/lib/AdHoc_modification.py at commit 3bd761aa4544b612352a52bae5094be75ba238c8."
+    ],
+    "files": [
+      {
+        "path": "sub-01/ses-01/eeg/sub-01_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 771058176,
+        "md5": "99304b3e9f43792d625ad36cf4153f3e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-01/ses-01/eeg/sub-01_ses-01_task-innerspeech_eeg.bdf?versionId=_epuv8s0yl8cjb4l5uTKzAXIwzu4zBec"
+      },
+      {
+        "path": "sub-01/ses-02/eeg/sub-01_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 702878208,
+        "md5": "e0ba741cc1f219f8a11c5ef183e6efc2",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-01/ses-02/eeg/sub-01_ses-02_task-innerspeech_eeg.bdf?versionId=Qe7z_MsozLj.Ly7NI8BeFdsTZ2hUxEmb"
+      },
+      {
+        "path": "sub-01/ses-03/eeg/sub-01_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 408271605,
+        "md5": "4de9738d5fcc3fa13d2f522715bc9221",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-01/ses-03/eeg/sub-01_ses-03_task-innerspeech_eeg.bdf?versionId=m1p8GPQ8WV8w9lL8pDWXYVU0RNTIAKs7"
+      },
+      {
+        "path": "sub-02/ses-01/eeg/sub-02_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 686464512,
+        "md5": "8c682af8b679705be2462aae5a198ed2",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-02/ses-01/eeg/sub-02_ses-01_task-innerspeech_eeg.bdf?versionId=wsGY0qgCdD_n9qOdfW.htUHoLZgOE8Jy"
+      },
+      {
+        "path": "sub-02/ses-02/eeg/sub-02_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 695723520,
+        "md5": "3c6eb2046eb2908e26a10a7d0b1c6e80",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-02/ses-02/eeg/sub-02_ses-02_task-innerspeech_eeg.bdf?versionId=LXHoN.ne550ZPJdAVUEAEVpo21kepQVa"
+      },
+      {
+        "path": "sub-02/ses-03/eeg/sub-02_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 691935744,
+        "md5": "83b25f16b2cde9299a09f9a362276f7b",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-02/ses-03/eeg/sub-02_ses-03_task-innerspeech_eeg.bdf?versionId=6vk8fwEVUZ_lUH7tHsinmPcjIdxiZ_C5"
+      },
+      {
+        "path": "sub-03/ses-01/eeg/sub-03_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 686885376,
+        "md5": "85e93049ac0bda6382786c259a60473a",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-03/ses-01/eeg/sub-03_ses-01_task-innerspeech_eeg.bdf?versionId=jR3I63cjRGYyjytOxhdJwGJI9tq7EbWW"
+      },
+      {
+        "path": "sub-03/ses-02/eeg/sub-03_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 688568832,
+        "md5": "ef23d403e44db7ea100f88050d2462ba",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-03/ses-02/eeg/sub-03_ses-02_task-innerspeech_eeg.bdf?versionId=Q5vpLayFJyBHrYPQQOQJ9TF12mbHydxb"
+      },
+      {
+        "path": "sub-03/ses-03/eeg/sub-03_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 404064768,
+        "md5": "2bddd960328f3aab62a9b6868e04a45c",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-03/ses-03/eeg/sub-03_ses-03_task-innerspeech_eeg.bdf?versionId=kq46KiDc4GyGNuL_iG41JAjhP3hdv05_"
+      },
+      {
+        "path": "sub-04/ses-01/eeg/sub-04_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 680993280,
+        "md5": "96015fbc1b1970bbda52a5c37a0f221e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-04/ses-01/eeg/sub-04_ses-01_task-innerspeech_eeg.bdf?versionId=C7UmGnHLRNKerf7eG9ccufxagJ7_bu3P"
+      },
+      {
+        "path": "sub-04/ses-02/eeg/sub-04_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 693619200,
+        "md5": "0586a84ba9be6c8cd491c3ab40850406",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-04/ses-02/eeg/sub-04_ses-02_task-innerspeech_eeg.bdf?versionId=x1PERv0gt9xIT9fnFm1Hgt5CKwxLac.Y"
+      },
+      {
+        "path": "sub-04/ses-03/eeg/sub-04_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 689410560,
+        "md5": "3998c605c586d429323c14fa66f8fb74",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-04/ses-03/eeg/sub-04_ses-03_task-innerspeech_eeg.bdf?versionId=ViMCzuvIQ67jj1S0LCYnSQ1vJo7Gz.IU"
+      },
+      {
+        "path": "sub-05/ses-01/eeg/sub-05_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 683097600,
+        "md5": "da31613d283c49beefad7e3b9b822942",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-05/ses-01/eeg/sub-05_ses-01_task-innerspeech_eeg.bdf?versionId=0BEf0JTw3FX6sygZGIKtTBEfQCtXu5nL"
+      },
+      {
+        "path": "sub-05/ses-02/eeg/sub-05_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 678468096,
+        "md5": "b026e597870da201279ace6cafd889d3",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-05/ses-02/eeg/sub-05_ses-02_task-innerspeech_eeg.bdf?versionId=epBjlFYKk6hpwEVWJJNj33r5BdvqOH2Q"
+      },
+      {
+        "path": "sub-05/ses-03/eeg/sub-05_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 696565248,
+        "md5": "926ada65b905eb37d48e1218b81bea23",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-05/ses-03/eeg/sub-05_ses-03_task-innerspeech_eeg.bdf?versionId=d6Jj7WxEQPaJfQV8vJ6XzgcqC0dbliWO"
+      },
+      {
+        "path": "sub-06/ses-01/eeg/sub-06_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 677205504,
+        "md5": "12ab441a598ac8842259a6676c481d9c",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-06/ses-01/eeg/sub-06_ses-01_task-innerspeech_eeg.bdf?versionId=8yxAvrEcWxGN5PBCZRLcpGdXG0FvUZ8u"
+      },
+      {
+        "path": "sub-06/ses-02/eeg/sub-06_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 686885376,
+        "md5": "e82f2fde3a7c964e4892914e12ea738e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-06/ses-02/eeg/sub-06_ses-02_task-innerspeech_eeg.bdf?versionId=DRmP6s09Khf1VgapYGeRERkuv6T2AJHq"
+      },
+      {
+        "path": "sub-06/ses-03/eeg/sub-06_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 503388672,
+        "md5": "2f3c8f1608e382ccbb521b58ab335e9e",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-06/ses-03/eeg/sub-06_ses-03_task-innerspeech_eeg.bdf?versionId=yfCFiCsKR5tJoIw_T2tPm2Pfd2eRwYWT"
+      },
+      {
+        "path": "sub-07/ses-01/eeg/sub-07_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 679730688,
+        "md5": "40a15d7ec000bfb2aa2ec3dbeac0f375",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-07/ses-01/eeg/sub-07_ses-01_task-innerspeech_eeg.bdf?versionId=_mXWBEYVtzIdwPoRNBDOKkHJeLortLRQ"
+      },
+      {
+        "path": "sub-07/ses-02/eeg/sub-07_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 676363776,
+        "md5": "58937c030cd46bc5dcb066c3f213891b",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-07/ses-02/eeg/sub-07_ses-02_task-innerspeech_eeg.bdf?versionId=lkK7d_PJPdSCaeHQGjcNzDe4sEuGKjY."
+      },
+      {
+        "path": "sub-07/ses-03/eeg/sub-07_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 696565248,
+        "md5": "6d8a5ebdaf1eefab751a1c3f25d211a6",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-07/ses-03/eeg/sub-07_ses-03_task-innerspeech_eeg.bdf?versionId=_7UN7upGYBUmVm47ZKPbtacaLx_sefVv"
+      },
+      {
+        "path": "sub-08/ses-01/eeg/sub-08_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 681414144,
+        "md5": "4e6882869e3f3971fa4a3f96b2f43238",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-08/ses-01/eeg/sub-08_ses-01_task-innerspeech_eeg.bdf?versionId=Z8XGw28ilJjOu.1gmo7fcIbd_pYJ04kZ"
+      },
+      {
+        "path": "sub-08/ses-02/eeg/sub-08_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 694881792,
+        "md5": "f598033aff3ae7123a3d8f040c197bd0",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-08/ses-02/eeg/sub-08_ses-02_task-innerspeech_eeg.bdf?versionId=uN6TnudQugx3CZkrlcAUPO.AFByExCDR"
+      },
+      {
+        "path": "sub-08/ses-03/eeg/sub-08_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 404064768,
+        "md5": "9232720390413dabde6cc91c02997861",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-08/ses-03/eeg/sub-08_ses-03_task-innerspeech_eeg.bdf?versionId=cZS95JgnCPbriUOsE9pIoTGFfNha4UlS"
+      },
+      {
+        "path": "sub-09/ses-01/eeg/sub-09_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 683939328,
+        "md5": "6785968ed8607bbe96a5e001887667c2",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-09/ses-01/eeg/sub-09_ses-01_task-innerspeech_eeg.bdf?versionId=xfvQYuEAv.pnIxs5lb0duXeNvxjqt.2V"
+      },
+      {
+        "path": "sub-09/ses-02/eeg/sub-09_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 672155136,
+        "md5": "df08d244e06c66fa8f03cb7551c4a699",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-09/ses-02/eeg/sub-09_ses-02_task-innerspeech_eeg.bdf?versionId=.a8_36qvVjE8nj8ahuq9kPphIgijxEEY"
+      },
+      {
+        "path": "sub-09/ses-03/eeg/sub-09_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 681414144,
+        "md5": "3627c0e6e8707f6c91ebc79b908b0bee",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-09/ses-03/eeg/sub-09_ses-03_task-innerspeech_eeg.bdf?versionId=1tPi3BnQH1J089j1iqWdXrxRsf61xRUE"
+      },
+      {
+        "path": "sub-10/ses-01/eeg/sub-10_ses-01_task-innerspeech_eeg.bdf",
+        "bytes": 673838592,
+        "md5": "47da206a83bfb09136d2b1cd86c0a608",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-10/ses-01/eeg/sub-10_ses-01_task-innerspeech_eeg.bdf?versionId=quZuW7ovT5OBjCt.1uNy.p4O1lppdQyc"
+      },
+      {
+        "path": "sub-10/ses-02/eeg/sub-10_ses-02_task-innerspeech_eeg.bdf",
+        "bytes": 680572416,
+        "md5": "93060eb64ff46412ec33b7ffe37f35bf",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-10/ses-02/eeg/sub-10_ses-02_task-innerspeech_eeg.bdf?versionId=EuqcS67GTlQcXdNJMyaJ.4dLGdbITPPO"
+      },
+      {
+        "path": "sub-10/ses-03/eeg/sub-10_ses-03_task-innerspeech_eeg.bdf",
+        "bytes": 674259456,
+        "md5": "654b1a0b75b52080b2d5187c4a458d1a",
+        "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-10/ses-03/eeg/sub-10_ses-03_task-innerspeech_eeg.bdf?versionId=idbyHT_VGW.skMLBa6R7Ms0F..JexW3h"
+      }
+    ]
+  },
+  "software": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "mne": "1.10.2",
+    "joblib": "1.6.0"
+  },
+  "python": "3.12.3",
+  "git_head_at_execution": "92d5844a75c7769197a9a687cc248389d213f575",
+  "git_working_tree_dirty": false,
+  "source_sha256": {
+    "run.py": "62b8fd92a9e48204944d666abb9d81c252f319bc90b8626f768c086a88a0f569",
+    "baseline.py": "d0d4cdb4140f8b7b4748db969b2a8e88178f61333cb2420cf475f9952ab2d1b3"
+  },
+  "labels": [
+    "arriba",
+    "abajo",
+    "derecha",
+    "izquierda"
+  ],
+  "audit_summary": {
+    "files": 30,
+    "accepted": 5616,
+    "rejected": {
+      "incomplete_sequence": 20
+    },
+    "trials_relabelled": 40,
+    "by_condition": {
+      "pronounced": 1120,
+      "inner": 2228,
+      "visualized": 2268
+    }
+  },
+  "audit": [
+    {
+      "file": "sub-01/ses-01/eeg/sub-01_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "34": 50,
+        "44": 200,
+        "45": 200,
+        "46": 199,
+        "31": 50,
+        "33": 50,
+        "32": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 45,
+        "61": 9,
+        "62": 14,
+        "63": 13,
+        "64": 9,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "inner/abajo": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "inner/abajo": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-01/ses-02/eeg/sub-01_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "31": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "33": 50,
+        "34": 50,
+        "32": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "62": 4,
+        "61": 5,
+        "64": 3,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/abajo": 10,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/abajo": 10,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-01/ses-03/eeg/sub-01_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 100,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 100,
+        "33": 25,
+        "44": 100,
+        "45": 100,
+        "46": 100,
+        "31": 25,
+        "32": 25,
+        "34": 25,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 4,
+        "63": 1,
+        "62": 1,
+        "23": 2,
+        "64": 1,
+        "61": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 5,
+        "pronounced/arriba": 5,
+        "pronounced/abajo": 5,
+        "pronounced/izquierda": 5,
+        "inner/derecha": 10,
+        "inner/abajo": 10,
+        "inner/arriba": 10,
+        "inner/izquierda": 10,
+        "visualized/izquierda": 10,
+        "visualized/derecha": 10,
+        "visualized/abajo": 10,
+        "visualized/arriba": 10
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 5,
+        "pronounced/arriba": 5,
+        "pronounced/abajo": 5,
+        "pronounced/izquierda": 5,
+        "inner/derecha": 10,
+        "inner/abajo": 10,
+        "inner/arriba": 10,
+        "inner/izquierda": 10,
+        "visualized/izquierda": 10,
+        "visualized/derecha": 10,
+        "visualized/abajo": 10,
+        "visualized/arriba": 10
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-02/ses-01/eeg/sub-02_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {
+        "incomplete_sequence": 1
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 199,
+        "32": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "34": 50,
+        "33": 50,
+        "31": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 11,
+        "61": 2,
+        "63": 4,
+        "62": 3,
+        "23": 2,
+        "64": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 10,
+        "inner/abajo": 19,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 10,
+        "inner/abajo": 19,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-02/ses-02/eeg/sub-02_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "31": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "32": 50,
+        "33": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 16,
+        "62": 2,
+        "61": 4,
+        "64": 8,
+        "63": 2,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-02/ses-03/eeg/sub-02_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "31": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "32": 50,
+        "33": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 16,
+        "64": 6,
+        "62": 3,
+        "61": 4,
+        "23": 2,
+        "63": 3,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/izquierda": 20,
+        "inner/derecha": 20,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/izquierda": 20,
+        "inner/derecha": 20,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-03/ses-01/eeg/sub-03_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {
+        "incomplete_sequence": 1
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 199,
+        "34": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "31": 50,
+        "33": 50,
+        "32": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "62": 3,
+        "63": 4,
+        "61": 1,
+        "64": 4,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 19,
+        "inner/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "inner/abajo": 10,
+        "inner/derecha": 10,
+        "inner/izquierda": 9,
+        "inner/arriba": 10,
+        "visualized/izquierda": 30,
+        "visualized/derecha": 30,
+        "visualized/arriba": 30,
+        "visualized/abajo": 30
+      },
+      "trials_relabelled": 40
+    },
+    {
+      "file": "sub-03/ses-02/eeg/sub-03_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "31": 50,
+        "44": 200,
+        "45": 200,
+        "46": 198,
+        "33": 50,
+        "32": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 10,
+        "63": 4,
+        "61": 3,
+        "64": 3,
+        "62": 1,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-03/ses-03/eeg/sub-03_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 100,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 100,
+        "31": 25,
+        "44": 100,
+        "45": 100,
+        "46": 99,
+        "33": 25,
+        "32": 25,
+        "34": 25,
+        "16": 5,
+        "51": 4,
+        "22": 3,
+        "17": 8,
+        "61": 2,
+        "64": 6,
+        "23": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/arriba": 5,
+        "pronounced/derecha": 5,
+        "pronounced/abajo": 5,
+        "pronounced/izquierda": 5,
+        "inner/abajo": 15,
+        "inner/izquierda": 15,
+        "inner/arriba": 15,
+        "inner/derecha": 15,
+        "visualized/abajo": 5,
+        "visualized/arriba": 5,
+        "visualized/derecha": 5,
+        "visualized/izquierda": 5
+      },
+      "counts_after_documented_correction": {
+        "pronounced/arriba": 5,
+        "pronounced/derecha": 5,
+        "pronounced/abajo": 5,
+        "pronounced/izquierda": 5,
+        "inner/abajo": 15,
+        "inner/izquierda": 15,
+        "inner/arriba": 15,
+        "inner/derecha": 15,
+        "visualized/abajo": 5,
+        "visualized/arriba": 5,
+        "visualized/derecha": 5,
+        "visualized/izquierda": 5
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-04/ses-01/eeg/sub-04_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "34": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "32": 50,
+        "33": 50,
+        "31": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "61": 2,
+        "63": 3,
+        "62": 2,
+        "64": 4,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 10,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 10,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-04/ses-02/eeg/sub-04_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "33": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "32": 50,
+        "34": 50,
+        "31": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 14,
+        "61": 5,
+        "63": 2,
+        "64": 3,
+        "62": 4,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-04/ses-03/eeg/sub-04_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "34": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "31": 50,
+        "32": 50,
+        "33": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 14,
+        "64": 2,
+        "61": 4,
+        "63": 2,
+        "23": 2,
+        "62": 5,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/derecha": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/derecha": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-05/ses-01/eeg/sub-05_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 197,
+      "rejected": {
+        "incomplete_sequence": 2
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 198,
+        "33": 49,
+        "44": 200,
+        "45": 200,
+        "46": 199,
+        "31": 50,
+        "32": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "64": 6,
+        "63": 3,
+        "62": 3,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 9,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "inner/derecha": 19,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 19,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 9,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "inner/derecha": 19,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 19,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-05/ses-02/eeg/sub-05_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {
+        "incomplete_sequence": 1
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "32": 50,
+        "44": 200,
+        "45": 199,
+        "46": 200,
+        "31": 50,
+        "33": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 10,
+        "62": 3,
+        "63": 3,
+        "64": 3,
+        "61": 1,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 9,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/arriba": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 9,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/arriba": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-05/ses-03/eeg/sub-05_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "33": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "34": 50,
+        "31": 50,
+        "32": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 13,
+        "62": 5,
+        "64": 5,
+        "61": 3,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/arriba": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/arriba": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-06/ses-01/eeg/sub-06_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 198,
+      "rejected": {
+        "incomplete_sequence": 2
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 199,
+        "34": 50,
+        "44": 199,
+        "45": 200,
+        "46": 200,
+        "32": 50,
+        "33": 50,
+        "31": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "61": 2,
+        "63": 4,
+        "64": 4,
+        "62": 2,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 9,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "inner/arriba": 19,
+        "inner/izquierda": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 9,
+        "inner/abajo": 20,
+        "inner/derecha": 20,
+        "inner/arriba": 19,
+        "inner/izquierda": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-06/ses-02/eeg/sub-06_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "33": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "32": 50,
+        "34": 49,
+        "31": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "61": 2,
+        "63": 4,
+        "62": 3,
+        "23": 2,
+        "64": 3,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 19
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "inner/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 19
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-06/ses-03/eeg/sub-06_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 139,
+      "rejected": {
+        "incomplete_sequence": 1
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 140,
+        "32": 35,
+        "44": 139,
+        "45": 140,
+        "46": 140,
+        "33": 35,
+        "31": 35,
+        "34": 35,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 9,
+        "61": 5,
+        "64": 2,
+        "23": 2,
+        "63": 1,
+        "62": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/abajo": 7,
+        "pronounced/derecha": 7,
+        "pronounced/arriba": 7,
+        "pronounced/izquierda": 7,
+        "inner/izquierda": 14,
+        "inner/abajo": 14,
+        "inner/derecha": 14,
+        "inner/arriba": 14,
+        "visualized/arriba": 14,
+        "visualized/izquierda": 14,
+        "visualized/abajo": 13,
+        "visualized/derecha": 14
+      },
+      "counts_after_documented_correction": {
+        "pronounced/abajo": 7,
+        "pronounced/derecha": 7,
+        "pronounced/arriba": 7,
+        "pronounced/izquierda": 7,
+        "inner/izquierda": 14,
+        "inner/abajo": 14,
+        "inner/derecha": 14,
+        "inner/arriba": 14,
+        "visualized/arriba": 14,
+        "visualized/izquierda": 14,
+        "visualized/abajo": 13,
+        "visualized/derecha": 14
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-07/ses-01/eeg/sub-07_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {
+        "incomplete_sequence": 1
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "32": 50,
+        "44": 199,
+        "45": 200,
+        "46": 200,
+        "31": 50,
+        "33": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "62": 4,
+        "64": 4,
+        "61": 3,
+        "23": 2,
+        "63": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/izquierda": 20,
+        "inner/derecha": 20,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 19,
+        "visualized/abajo": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/izquierda": 20,
+        "inner/derecha": 20,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 19,
+        "visualized/abajo": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-07/ses-02/eeg/sub-07_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 198,
+      "rejected": {
+        "incomplete_sequence": 2
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "34": 50,
+        "44": 198,
+        "45": 200,
+        "46": 200,
+        "32": 50,
+        "31": 50,
+        "33": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 11,
+        "61": 3,
+        "63": 5,
+        "64": 3,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 9,
+        "pronounced/derecha": 10,
+        "inner/derecha": 20,
+        "inner/izquierda": 19,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 9,
+        "pronounced/derecha": 10,
+        "inner/derecha": 20,
+        "inner/izquierda": 19,
+        "inner/arriba": 20,
+        "inner/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-07/ses-03/eeg/sub-07_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "34": 49,
+        "44": 200,
+        "45": 200,
+        "46": 198,
+        "33": 50,
+        "32": 50,
+        "31": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 16,
+        "61": 6,
+        "64": 5,
+        "63": 3,
+        "23": 2,
+        "62": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 9,
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 9,
+        "pronounced/derecha": 10,
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-08/ses-01/eeg/sub-08_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "34": 49,
+        "44": 200,
+        "45": 200,
+        "46": 199,
+        "31": 50,
+        "32": 50,
+        "33": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "63": 3,
+        "62": 5,
+        "61": 2,
+        "64": 2,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 19,
+        "visualized/derecha": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 19,
+        "visualized/derecha": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-08/ses-02/eeg/sub-08_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 200,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "34": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "31": 50,
+        "32": 50,
+        "33": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 11,
+        "64": 3,
+        "62": 2,
+        "61": 5,
+        "23": 2,
+        "63": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/abajo": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-08/ses-03/eeg/sub-08_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 100,
+      "rejected": {},
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 100,
+        "33": 25,
+        "44": 100,
+        "45": 100,
+        "46": 99,
+        "32": 25,
+        "34": 25,
+        "31": 25,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 8,
+        "61": 1,
+        "62": 1,
+        "64": 4,
+        "63": 2,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 5,
+        "pronounced/abajo": 5,
+        "pronounced/izquierda": 5,
+        "pronounced/arriba": 5,
+        "inner/derecha": 10,
+        "inner/arriba": 10,
+        "inner/abajo": 10,
+        "inner/izquierda": 10,
+        "visualized/abajo": 10,
+        "visualized/derecha": 10,
+        "visualized/arriba": 10,
+        "visualized/izquierda": 10
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 5,
+        "pronounced/abajo": 5,
+        "pronounced/izquierda": 5,
+        "pronounced/arriba": 5,
+        "inner/derecha": 10,
+        "inner/arriba": 10,
+        "inner/abajo": 10,
+        "inner/izquierda": 10,
+        "visualized/abajo": 10,
+        "visualized/derecha": 10,
+        "visualized/arriba": 10,
+        "visualized/izquierda": 10
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-09/ses-01/eeg/sub-09_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 198,
+      "rejected": {
+        "incomplete_sequence": 2
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "33": 50,
+        "44": 199,
+        "45": 199,
+        "46": 200,
+        "31": 50,
+        "32": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 12,
+        "64": 6,
+        "63": 3,
+        "62": 3,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 18,
+        "inner/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/izquierda": 10,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 18,
+        "inner/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-09/ses-02/eeg/sub-09_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {
+        "incomplete_sequence": 1
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 199,
+        "32": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "31": 50,
+        "33": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 10,
+        "62": 3,
+        "63": 3,
+        "64": 3,
+        "61": 1,
+        "23": 2,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 9,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/arriba": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/abajo": 10,
+        "pronounced/arriba": 9,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/izquierda": 20,
+        "inner/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 20,
+        "visualized/arriba": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-09/ses-03/eeg/sub-09_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {
+        "incomplete_sequence": 1
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "33": 50,
+        "44": 200,
+        "45": 199,
+        "46": 200,
+        "34": 50,
+        "31": 50,
+        "32": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 13,
+        "62": 5,
+        "64": 5,
+        "61": 2,
+        "23": 2,
+        "63": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 19,
+        "visualized/arriba": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "inner/derecha": 20,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/abajo": 19,
+        "visualized/arriba": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-10/ses-01/eeg/sub-10_ses-01_task-innerspeech_eeg.bdf",
+      "accepted": 198,
+      "rejected": {
+        "incomplete_sequence": 2
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "34": 50,
+        "44": 200,
+        "45": 200,
+        "46": 200,
+        "33": 50,
+        "31": 49,
+        "32": 51,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 11,
+        "62": 5,
+        "63": 4,
+        "23": 2,
+        "61": 1,
+        "64": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/izquierda": 10,
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 9,
+        "pronounced/abajo": 10,
+        "inner/izquierda": 20,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 19
+      },
+      "counts_after_documented_correction": {
+        "pronounced/izquierda": 10,
+        "pronounced/derecha": 10,
+        "pronounced/arriba": 9,
+        "pronounced/abajo": 10,
+        "inner/izquierda": 20,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/arriba": 20,
+        "visualized/abajo": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/derecha": 19
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-10/ses-02/eeg/sub-10_ses-02_task-innerspeech_eeg.bdf",
+      "accepted": 198,
+      "rejected": {
+        "incomplete_sequence": 2
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "33": 50,
+        "44": 198,
+        "45": 200,
+        "46": 200,
+        "34": 50,
+        "31": 50,
+        "32": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 11,
+        "63": 5,
+        "62": 3,
+        "64": 2,
+        "23": 2,
+        "61": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 9,
+        "pronounced/abajo": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 19,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "pronounced/arriba": 9,
+        "pronounced/abajo": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 19,
+        "inner/izquierda": 20,
+        "inner/abajo": 20,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20,
+        "visualized/izquierda": 20,
+        "visualized/arriba": 20
+      },
+      "trials_relabelled": 0
+    },
+    {
+      "file": "sub-10/ses-03/eeg/sub-10_ses-03_task-innerspeech_eeg.bdf",
+      "accepted": 199,
+      "rejected": {
+        "incomplete_sequence": 1
+      },
+      "event_counts": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 5,
+        "21": 1,
+        "42": 200,
+        "31": 50,
+        "44": 200,
+        "45": 199,
+        "46": 200,
+        "32": 50,
+        "33": 50,
+        "34": 50,
+        "16": 5,
+        "51": 4,
+        "22": 2,
+        "17": 10,
+        "63": 3,
+        "62": 2,
+        "64": 4,
+        "23": 2,
+        "61": 1,
+        "12": 1
+      },
+      "counts": {
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 19,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20
+      },
+      "counts_after_documented_correction": {
+        "pronounced/arriba": 10,
+        "pronounced/abajo": 10,
+        "pronounced/derecha": 10,
+        "pronounced/izquierda": 10,
+        "inner/arriba": 20,
+        "inner/derecha": 20,
+        "inner/abajo": 20,
+        "inner/izquierda": 20,
+        "visualized/arriba": 20,
+        "visualized/izquierda": 19,
+        "visualized/abajo": 20,
+        "visualized/derecha": 20
+      },
+      "trials_relabelled": 0
+    }
+  ],
+  "channels": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18",
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A23",
+    "A24",
+    "A25",
+    "A26",
+    "A27",
+    "A28",
+    "A29",
+    "A30",
+    "A31",
+    "A32",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "B16",
+    "B17",
+    "B18",
+    "B19",
+    "B20",
+    "B21",
+    "B22",
+    "B23",
+    "B24",
+    "B25",
+    "B26",
+    "B27",
+    "B28",
+    "B29",
+    "B30",
+    "B31",
+    "B32",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D20",
+    "D21",
+    "D22",
+    "D23",
+    "D24",
+    "D25",
+    "D26",
+    "D27",
+    "D28",
+    "D29",
+    "D30",
+    "D31",
+    "D32",
+    "EXG1",
+    "EXG2",
+    "EXG3",
+    "EXG4",
+    "EXG5",
+    "EXG6",
+    "EXG7",
+    "EXG8"
+  ],
+  "experiments": {
+    "inner/eeg": {
+      "pooled": {
+        "n": 2228,
+        "balanced_accuracy": 0.26253631368374925,
+        "macro_f1": 0.26161466217239904,
+        "confusion_matrix": [
+          [
+            124,
+            147,
+            157,
+            128
+          ],
+          [
+            135,
+            163,
+            136,
+            124
+          ],
+          [
+            133,
+            133,
+            171,
+            120
+          ],
+          [
+            145,
+            135,
+            150,
+            127
+          ]
+        ],
+        "log_loss": 2.212368905493132,
+        "multiclass_brier": 0.9848189231899847
+      },
+      "majority": {
+        "n": 2228,
+        "balanced_accuracy": 0.24919741626053996,
+        "macro_f1": 0.13424763433759476,
+        "confusion_matrix": [
+          [
+            58,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "held_out": "sub-01",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.30500000000000005,
+            "macro_f1": 0.27414371944200056,
+            "confusion_matrix": [
+              [
+                6,
+                18,
+                21,
+                5
+              ],
+              [
+                4,
+                25,
+                15,
+                6
+              ],
+              [
+                5,
+                19,
+                24,
+                2
+              ],
+              [
+                5,
+                17,
+                22,
+                6
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "n": 38,
+            "balanced_accuracy": 0.38492063492063494,
+            "macro_f1": 0.366088486676722,
+            "confusion_matrix": [
+              [
+                5,
+                0,
+                3,
+                2
+              ],
+              [
+                7,
+                2,
+                1,
+                2
+              ],
+              [
+                4,
+                0,
+                4,
+                1
+              ],
+              [
+                0,
+                3,
+                1,
+                3
+              ]
+            ]
+          },
+          "retained_train": 1734,
+          "total_train": 2028,
+          "coverage": 0.19
+        },
+        {
+          "held_out": "sub-02",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.251271186440678,
+            "macro_f1": 0.16869105297157622,
+            "confusion_matrix": [
+              [
+                41,
+                18,
+                1,
+                0
+              ],
+              [
+                40,
+                18,
+                1,
+                0
+              ],
+              [
+                43,
+                16,
+                1,
+                0
+              ],
+              [
+                41,
+                18,
+                1,
+                0
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "status": "not_estimable_missing_classes",
+            "n": 0
+          },
+          "retained_train": 1731,
+          "total_train": 1989,
+          "coverage": 0.0
+        },
+        {
+          "held_out": "sub-03",
+          "all_trials": {
+            "n": 179,
+            "balanced_accuracy": 0.2892676767676768,
+            "macro_f1": 0.2598457727274206,
+            "confusion_matrix": [
+              [
+                10,
+                10,
+                16,
+                9
+              ],
+              [
+                11,
+                11,
+                20,
+                3
+              ],
+              [
+                6,
+                7,
+                28,
+                4
+              ],
+              [
+                17,
+                6,
+                18,
+                3
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "n": 175,
+            "balanced_accuracy": 0.3381690660760428,
+            "macro_f1": 0.3066554262746621,
+            "confusion_matrix": [
+              [
+                9,
+                10,
+                19,
+                7
+              ],
+              [
+                12,
+                13,
+                19,
+                1
+              ],
+              [
+                4,
+                7,
+                31,
+                1
+              ],
+              [
+                11,
+                8,
+                17,
+                6
+              ]
+            ]
+          },
+          "retained_train": 1746,
+          "total_train": 2049,
+          "coverage": 0.9776536312849162
+        },
+        {
+          "held_out": "sub-04",
+          "all_trials": {
+            "n": 240,
+            "balanced_accuracy": 0.30416666666666664,
+            "macro_f1": 0.28852075236687336,
+            "confusion_matrix": [
+              [
+                11,
+                5,
+                14,
+                30
+              ],
+              [
+                13,
+                11,
+                5,
+                31
+              ],
+              [
+                11,
+                6,
+                17,
+                26
+              ],
+              [
+                8,
+                5,
+                13,
+                34
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "n": 224,
+            "balanced_accuracy": 0.26940854400019554,
+            "macro_f1": 0.24364213953704322,
+            "confusion_matrix": [
+              [
+                12,
+                3,
+                25,
+                17
+              ],
+              [
+                17,
+                4,
+                21,
+                13
+              ],
+              [
+                7,
+                5,
+                28,
+                14
+              ],
+              [
+                10,
+                2,
+                30,
+                16
+              ]
+            ]
+          },
+          "retained_train": 1693,
+          "total_train": 1988,
+          "coverage": 0.9333333333333333
+        },
+        {
+          "held_out": "sub-05",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2418785310734463,
+            "macro_f1": 0.21429879076937902,
+            "confusion_matrix": [
+              [
+                21,
+                32,
+                4,
+                3
+              ],
+              [
+                24,
+                26,
+                4,
+                6
+              ],
+              [
+                26,
+                22,
+                3,
+                8
+              ],
+              [
+                23,
+                25,
+                4,
+                8
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "status": "not_estimable_missing_classes",
+            "n": 0
+          },
+          "retained_train": 1704,
+          "total_train": 1989,
+          "coverage": 0.0
+        },
+        {
+          "held_out": "sub-06",
+          "all_trials": {
+            "n": 215,
+            "balanced_accuracy": 0.29254018169112506,
+            "macro_f1": 0.28900805525519485,
+            "confusion_matrix": [
+              [
+                10,
+                12,
+                14,
+                17
+              ],
+              [
+                5,
+                21,
+                16,
+                12
+              ],
+              [
+                8,
+                14,
+                16,
+                16
+              ],
+              [
+                8,
+                16,
+                14,
+                16
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "n": 212,
+            "balanced_accuracy": 0.2822595817878837,
+            "macro_f1": 0.27457359096989775,
+            "confusion_matrix": [
+              [
+                8,
+                14,
+                18,
+                12
+              ],
+              [
+                5,
+                23,
+                17,
+                8
+              ],
+              [
+                8,
+                15,
+                17,
+                14
+              ],
+              [
+                9,
+                14,
+                18,
+                12
+              ]
+            ]
+          },
+          "retained_train": 1715,
+          "total_train": 2013,
+          "coverage": 0.986046511627907
+        },
+        {
+          "held_out": "sub-07",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2625706214689265,
+            "macro_f1": 0.21018161362905818,
+            "confusion_matrix": [
+              [
+                7,
+                16,
+                34,
+                3
+              ],
+              [
+                5,
+                16,
+                37,
+                2
+              ],
+              [
+                7,
+                11,
+                39,
+                3
+              ],
+              [
+                5,
+                19,
+                34,
+                1
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "n": 235,
+            "balanced_accuracy": 0.2578949931813754,
+            "macro_f1": 0.2091855097473075,
+            "confusion_matrix": [
+              [
+                6,
+                22,
+                31,
+                0
+              ],
+              [
+                6,
+                22,
+                30,
+                0
+              ],
+              [
+                4,
+                20,
+                32,
+                4
+              ],
+              [
+                6,
+                26,
+                25,
+                1
+              ]
+            ]
+          },
+          "retained_train": 1694,
+          "total_train": 1989,
+          "coverage": 0.9832635983263598
+        },
+        {
+          "held_out": "sub-08",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.22500000000000003,
+            "macro_f1": 0.19750443342345744,
+            "confusion_matrix": [
+              [
+                14,
+                1,
+                7,
+                28
+              ],
+              [
+                13,
+                4,
+                6,
+                27
+              ],
+              [
+                12,
+                5,
+                4,
+                29
+              ],
+              [
+                20,
+                2,
+                5,
+                23
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "n": 198,
+            "balanced_accuracy": 0.23500000000000001,
+            "macro_f1": 0.20220976070179333,
+            "confusion_matrix": [
+              [
+                16,
+                0,
+                11,
+                23
+              ],
+              [
+                17,
+                0,
+                6,
+                25
+              ],
+              [
+                16,
+                1,
+                11,
+                22
+              ],
+              [
+                25,
+                0,
+                5,
+                20
+              ]
+            ]
+          },
+          "retained_train": 1727,
+          "total_train": 2028,
+          "coverage": 0.99
+        },
+        {
+          "held_out": "sub-09",
+          "all_trials": {
+            "n": 238,
+            "balanced_accuracy": 0.19612068965517243,
+            "macro_f1": 0.15662759804092768,
+            "confusion_matrix": [
+              [
+                2,
+                23,
+                32,
+                1
+              ],
+              [
+                14,
+                17,
+                26,
+                3
+              ],
+              [
+                12,
+                18,
+                27,
+                3
+              ],
+              [
+                9,
+                19,
+                31,
+                1
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "n": 238,
+            "balanced_accuracy": 0.23764367816091955,
+            "macro_f1": 0.18774703718549776,
+            "confusion_matrix": [
+              [
+                1,
+                30,
+                23,
+                4
+              ],
+              [
+                3,
+                23,
+                30,
+                4
+              ],
+              [
+                9,
+                21,
+                30,
+                0
+              ],
+              [
+                4,
+                23,
+                30,
+                3
+              ]
+            ]
+          },
+          "retained_train": 1695,
+          "total_train": 1990,
+          "coverage": 1.0
+        },
+        {
+          "held_out": "sub-10",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.26334745762711864,
+            "macro_f1": 0.2294315072501939,
+            "confusion_matrix": [
+              [
+                2,
+                12,
+                14,
+                32
+              ],
+              [
+                6,
+                14,
+                6,
+                34
+              ],
+              [
+                3,
+                15,
+                12,
+                29
+              ],
+              [
+                9,
+                8,
+                8,
+                35
+              ]
+            ]
+          },
+          "artifact_sensitivity": {
+            "n": 236,
+            "balanced_accuracy": 0.27581092928112216,
+            "macro_f1": 0.23408932946297206,
+            "confusion_matrix": [
+              [
+                9,
+                12,
+                8,
+                31
+              ],
+              [
+                6,
+                14,
+                4,
+                34
+              ],
+              [
+                7,
+                15,
+                3,
+                34
+              ],
+              [
+                9,
+                6,
+                5,
+                39
+              ]
+            ]
+          },
+          "retained_train": 1694,
+          "total_train": 1989,
+          "coverage": 0.9874476987447699
+        }
+      ],
+      "mean_participant_balanced_accuracy": 0.2631163011390811,
+      "permutation": {
+        "n": 999,
+        "statistic": "unweighted mean of per-participant balanced accuracy",
+        "null_mean": 0.24973235556340723,
+        "null_quantile_95": 0.26376386074296404,
+        "p_value": 0.06
+      }
+    },
+    "inner/eog": {
+      "pooled": {
+        "n": 2228,
+        "balanced_accuracy": 0.23831148204734992,
+        "macro_f1": 0.23443091544222458,
+        "confusion_matrix": [
+          [
+            154,
+            175,
+            104,
+            123
+          ],
+          [
+            158,
+            178,
+            108,
+            114
+          ],
+          [
+            150,
+            187,
+            92,
+            128
+          ],
+          [
+            149,
+            184,
+            117,
+            107
+          ]
+        ],
+        "log_loss": 1.3932900555322671,
+        "multiclass_brier": 0.7535959122079543
+      },
+      "majority": {
+        "n": 2228,
+        "balanced_accuracy": 0.24919741626053996,
+        "macro_f1": 0.13424763433759476,
+        "confusion_matrix": [
+          [
+            58,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "held_out": "sub-01",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.245,
+            "macro_f1": 0.1841726482899872,
+            "confusion_matrix": [
+              [
+                3,
+                0,
+                28,
+                19
+              ],
+              [
+                9,
+                0,
+                27,
+                14
+              ],
+              [
+                5,
+                3,
+                30,
+                12
+              ],
+              [
+                2,
+                1,
+                31,
+                16
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-02",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2560028248587571,
+            "macro_f1": 0.22206357515197403,
+            "confusion_matrix": [
+              [
+                23,
+                31,
+                2,
+                4
+              ],
+              [
+                23,
+                26,
+                3,
+                7
+              ],
+              [
+                18,
+                30,
+                1,
+                11
+              ],
+              [
+                21,
+                24,
+                4,
+                11
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-03",
+          "all_trials": {
+            "n": 179,
+            "balanced_accuracy": 0.22234848484848485,
+            "macro_f1": 0.1997215134181261,
+            "confusion_matrix": [
+              [
+                14,
+                17,
+                14,
+                0
+              ],
+              [
+                12,
+                13,
+                19,
+                1
+              ],
+              [
+                22,
+                8,
+                12,
+                3
+              ],
+              [
+                15,
+                14,
+                14,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-04",
+          "all_trials": {
+            "n": 240,
+            "balanced_accuracy": 0.24166666666666667,
+            "macro_f1": 0.21383104885515036,
+            "confusion_matrix": [
+              [
+                14,
+                32,
+                0,
+                14
+              ],
+              [
+                15,
+                32,
+                4,
+                9
+              ],
+              [
+                11,
+                31,
+                5,
+                13
+              ],
+              [
+                15,
+                36,
+                2,
+                7
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-05",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.23862994350282488,
+            "macro_f1": 0.21772113022113024,
+            "confusion_matrix": [
+              [
+                28,
+                4,
+                19,
+                9
+              ],
+              [
+                31,
+                7,
+                16,
+                6
+              ],
+              [
+                32,
+                4,
+                16,
+                7
+              ],
+              [
+                34,
+                2,
+                18,
+                6
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-06",
+          "all_trials": {
+            "n": 215,
+            "balanced_accuracy": 0.18597134870719775,
+            "macro_f1": 0.1734339831926532,
+            "confusion_matrix": [
+              [
+                9,
+                12,
+                5,
+                27
+              ],
+              [
+                10,
+                5,
+                12,
+                27
+              ],
+              [
+                7,
+                7,
+                6,
+                34
+              ],
+              [
+                14,
+                14,
+                6,
+                20
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-07",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.28757062146892653,
+            "macro_f1": 0.22444223747040648,
+            "confusion_matrix": [
+              [
+                41,
+                14,
+                5,
+                0
+              ],
+              [
+                34,
+                21,
+                5,
+                0
+              ],
+              [
+                33,
+                21,
+                6,
+                0
+              ],
+              [
+                27,
+                26,
+                5,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-08",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.21000000000000002,
+            "macro_f1": 0.1723756365060713,
+            "confusion_matrix": [
+              [
+                6,
+                2,
+                6,
+                36
+              ],
+              [
+                5,
+                6,
+                3,
+                36
+              ],
+              [
+                7,
+                6,
+                2,
+                35
+              ],
+              [
+                6,
+                8,
+                8,
+                28
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-09",
+          "all_trials": {
+            "n": 238,
+            "balanced_accuracy": 0.2603448275862069,
+            "macro_f1": 0.2574509462440497,
+            "confusion_matrix": [
+              [
+                14,
+                16,
+                14,
+                14
+              ],
+              [
+                18,
+                21,
+                8,
+                13
+              ],
+              [
+                15,
+                23,
+                10,
+                12
+              ],
+              [
+                15,
+                12,
+                16,
+                17
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-10",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.22111581920903955,
+            "macro_f1": 0.12843804188342003,
+            "confusion_matrix": [
+              [
+                2,
+                47,
+                11,
+                0
+              ],
+              [
+                1,
+                47,
+                11,
+                1
+              ],
+              [
+                0,
+                54,
+                4,
+                1
+              ],
+              [
+                0,
+                47,
+                13,
+                0
+              ]
+            ]
+          }
+        }
+      ],
+      "mean_participant_balanced_accuracy": 0.23686505368481042,
+      "permutation": {
+        "n": 199,
+        "statistic": "unweighted mean of per-participant balanced accuracy",
+        "null_mean": 0.25014290368673786,
+        "null_quantile_95": 0.26444122455973934,
+        "p_value": 0.91
+      }
+    },
+    "inner/emg": {
+      "pooled": {
+        "n": 2228,
+        "balanced_accuracy": 0.2521930419989022,
+        "macro_f1": 0.25005537343139683,
+        "confusion_matrix": [
+          [
+            123,
+            178,
+            124,
+            131
+          ],
+          [
+            112,
+            187,
+            126,
+            133
+          ],
+          [
+            126,
+            180,
+            119,
+            132
+          ],
+          [
+            125,
+            190,
+            109,
+            133
+          ]
+        ],
+        "log_loss": 1.3888243599818468,
+        "multiclass_brier": 0.7512682377411921
+      },
+      "majority": {
+        "n": 2228,
+        "balanced_accuracy": 0.24919741626053996,
+        "macro_f1": 0.13424763433759476,
+        "confusion_matrix": [
+          [
+            58,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "held_out": "sub-01",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.255,
+            "macro_f1": 0.17413968036694163,
+            "confusion_matrix": [
+              [
+                0,
+                40,
+                6,
+                4
+              ],
+              [
+                0,
+                40,
+                4,
+                6
+              ],
+              [
+                0,
+                41,
+                6,
+                3
+              ],
+              [
+                0,
+                42,
+                3,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-02",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2643361581920904,
+            "macro_f1": 0.24514878766067855,
+            "confusion_matrix": [
+              [
+                21,
+                28,
+                7,
+                4
+              ],
+              [
+                16,
+                26,
+                7,
+                10
+              ],
+              [
+                24,
+                28,
+                4,
+                4
+              ],
+              [
+                12,
+                32,
+                4,
+                12
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-03",
+          "all_trials": {
+            "n": 179,
+            "balanced_accuracy": 0.2909090909090909,
+            "macro_f1": 0.23797169811320756,
+            "confusion_matrix": [
+              [
+                0,
+                23,
+                8,
+                14
+              ],
+              [
+                0,
+                27,
+                5,
+                13
+              ],
+              [
+                0,
+                17,
+                9,
+                19
+              ],
+              [
+                0,
+                23,
+                5,
+                16
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-04",
+          "all_trials": {
+            "n": 240,
+            "balanced_accuracy": 0.21250000000000002,
+            "macro_f1": 0.18792375247892357,
+            "confusion_matrix": [
+              [
+                24,
+                1,
+                9,
+                26
+              ],
+              [
+                28,
+                4,
+                13,
+                15
+              ],
+              [
+                22,
+                4,
+                5,
+                29
+              ],
+              [
+                30,
+                2,
+                10,
+                18
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-05",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2334039548022599,
+            "macro_f1": 0.1616161616161616,
+            "confusion_matrix": [
+              [
+                21,
+                0,
+                4,
+                35
+              ],
+              [
+                21,
+                0,
+                2,
+                37
+              ],
+              [
+                26,
+                0,
+                1,
+                32
+              ],
+              [
+                26,
+                0,
+                0,
+                34
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-06",
+          "all_trials": {
+            "n": 215,
+            "balanced_accuracy": 0.26860587002096437,
+            "macro_f1": 0.2179502857468959,
+            "confusion_matrix": [
+              [
+                1,
+                10,
+                38,
+                4
+              ],
+              [
+                1,
+                15,
+                32,
+                6
+              ],
+              [
+                2,
+                11,
+                35,
+                6
+              ],
+              [
+                2,
+                15,
+                30,
+                7
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-07",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.27549435028248587,
+            "macro_f1": 0.2493549604631259,
+            "confusion_matrix": [
+              [
+                37,
+                7,
+                8,
+                8
+              ],
+              [
+                32,
+                11,
+                7,
+                10
+              ],
+              [
+                36,
+                7,
+                11,
+                6
+              ],
+              [
+                40,
+                6,
+                6,
+                7
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-08",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.22999999999999998,
+            "macro_f1": 0.18905896298958702,
+            "confusion_matrix": [
+              [
+                0,
+                11,
+                28,
+                11
+              ],
+              [
+                0,
+                10,
+                30,
+                10
+              ],
+              [
+                0,
+                12,
+                25,
+                13
+              ],
+              [
+                1,
+                14,
+                24,
+                11
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-09",
+          "all_trials": {
+            "n": 238,
+            "balanced_accuracy": 0.23405172413793104,
+            "macro_f1": 0.20494584553509038,
+            "confusion_matrix": [
+              [
+                5,
+                38,
+                2,
+                13
+              ],
+              [
+                2,
+                31,
+                8,
+                19
+              ],
+              [
+                1,
+                41,
+                5,
+                13
+              ],
+              [
+                3,
+                39,
+                3,
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-10",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.263771186440678,
+            "macro_f1": 0.2554561773713328,
+            "confusion_matrix": [
+              [
+                14,
+                20,
+                14,
+                12
+              ],
+              [
+                12,
+                23,
+                18,
+                7
+              ],
+              [
+                15,
+                19,
+                18,
+                7
+              ],
+              [
+                11,
+                17,
+                24,
+                8
+              ]
+            ]
+          }
+        }
+      ],
+      "mean_participant_balanced_accuracy": 0.25280723347855005,
+      "permutation": {
+        "n": 199,
+        "statistic": "unweighted mean of per-participant balanced accuracy",
+        "null_mean": 0.250267407729418,
+        "null_quantile_95": 0.26383425021454276,
+        "p_value": 0.375
+      }
+    },
+    "inner/cue_eeg": {
+      "pooled": {
+        "n": 2228,
+        "balanced_accuracy": 0.2787104248378676,
+        "macro_f1": 0.2784733979349706,
+        "confusion_matrix": [
+          [
+            136,
+            159,
+            125,
+            136
+          ],
+          [
+            152,
+            155,
+            113,
+            138
+          ],
+          [
+            140,
+            117,
+            148,
+            152
+          ],
+          [
+            140,
+            129,
+            106,
+            182
+          ]
+        ],
+        "log_loss": 2.117118657071698,
+        "multiclass_brier": 0.9813151467737765
+      },
+      "majority": {
+        "n": 2228,
+        "balanced_accuracy": 0.24919741626053996,
+        "macro_f1": 0.13424763433759476,
+        "confusion_matrix": [
+          [
+            58,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "held_out": "sub-01",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.23000000000000004,
+            "macro_f1": 0.21973992271910528,
+            "confusion_matrix": [
+              [
+                5,
+                12,
+                19,
+                14
+              ],
+              [
+                9,
+                8,
+                21,
+                12
+              ],
+              [
+                8,
+                8,
+                17,
+                17
+              ],
+              [
+                11,
+                9,
+                14,
+                16
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-02",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.32733050847457623,
+            "macro_f1": 0.3089080942579914,
+            "confusion_matrix": [
+              [
+                9,
+                28,
+                12,
+                11
+              ],
+              [
+                7,
+                33,
+                7,
+                12
+              ],
+              [
+                5,
+                30,
+                12,
+                13
+              ],
+              [
+                3,
+                29,
+                4,
+                24
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-03",
+          "all_trials": {
+            "n": 179,
+            "balanced_accuracy": 0.28459595959595957,
+            "macro_f1": 0.2752887974938717,
+            "confusion_matrix": [
+              [
+                8,
+                15,
+                17,
+                5
+              ],
+              [
+                7,
+                11,
+                20,
+                7
+              ],
+              [
+                10,
+                9,
+                22,
+                4
+              ],
+              [
+                6,
+                9,
+                19,
+                10
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-04",
+          "all_trials": {
+            "n": 240,
+            "balanced_accuracy": 0.24166666666666664,
+            "macro_f1": 0.1876675488773158,
+            "confusion_matrix": [
+              [
+                6,
+                16,
+                2,
+                36
+              ],
+              [
+                6,
+                10,
+                2,
+                42
+              ],
+              [
+                6,
+                9,
+                2,
+                43
+              ],
+              [
+                7,
+                11,
+                2,
+                40
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-05",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2678672316384181,
+            "macro_f1": 0.2660955867477607,
+            "confusion_matrix": [
+              [
+                26,
+                20,
+                4,
+                10
+              ],
+              [
+                34,
+                13,
+                6,
+                7
+              ],
+              [
+                32,
+                3,
+                17,
+                7
+              ],
+              [
+                32,
+                15,
+                5,
+                8
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-06",
+          "all_trials": {
+            "n": 215,
+            "balanced_accuracy": 0.32084206848357794,
+            "macro_f1": 0.3055228087217877,
+            "confusion_matrix": [
+              [
+                16,
+                9,
+                8,
+                20
+              ],
+              [
+                15,
+                15,
+                5,
+                19
+              ],
+              [
+                14,
+                10,
+                8,
+                22
+              ],
+              [
+                15,
+                5,
+                4,
+                30
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-07",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2884180790960452,
+            "macro_f1": 0.28193942578783177,
+            "confusion_matrix": [
+              [
+                12,
+                27,
+                11,
+                10
+              ],
+              [
+                16,
+                28,
+                8,
+                8
+              ],
+              [
+                14,
+                20,
+                16,
+                10
+              ],
+              [
+                14,
+                21,
+                11,
+                13
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-08",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.26,
+            "macro_f1": 0.24145830192291542,
+            "confusion_matrix": [
+              [
+                12,
+                9,
+                23,
+                6
+              ],
+              [
+                15,
+                10,
+                20,
+                5
+              ],
+              [
+                13,
+                5,
+                25,
+                7
+              ],
+              [
+                12,
+                8,
+                25,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-09",
+          "all_trials": {
+            "n": 238,
+            "balanced_accuracy": 0.27729885057471265,
+            "macro_f1": 0.274950279741652,
+            "confusion_matrix": [
+              [
+                16,
+                11,
+                20,
+                11
+              ],
+              [
+                15,
+                14,
+                16,
+                15
+              ],
+              [
+                10,
+                16,
+                22,
+                12
+              ],
+              [
+                19,
+                12,
+                15,
+                14
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-10",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2838276836158192,
+            "macro_f1": 0.27179987462090427,
+            "confusion_matrix": [
+              [
+                26,
+                12,
+                9,
+                13
+              ],
+              [
+                28,
+                13,
+                8,
+                11
+              ],
+              [
+                28,
+                7,
+                7,
+                17
+              ],
+              [
+                21,
+                10,
+                7,
+                22
+              ]
+            ]
+          }
+        }
+      ],
+      "mean_participant_balanced_accuracy": 0.2781847048145775,
+      "permutation": {
+        "n": 199,
+        "statistic": "unweighted mean of per-participant balanced accuracy",
+        "null_mean": 0.2494740738890149,
+        "null_quantile_95": 0.26626214412930144,
+        "p_value": 0.01
+      }
+    },
+    "pronounced/eeg": {
+      "pooled": {
+        "n": 1120,
+        "balanced_accuracy": 0.2641459327742792,
+        "macro_f1": 0.2600745363461065,
+        "confusion_matrix": [
+          [
+            75,
+            95,
+            47,
+            60
+          ],
+          [
+            63,
+            107,
+            48,
+            64
+          ],
+          [
+            55,
+            102,
+            59,
+            65
+          ],
+          [
+            71,
+            95,
+            59,
+            55
+          ]
+        ],
+        "log_loss": 2.975349144660051,
+        "multiclass_brier": 1.1161302410153513
+      },
+      "majority": {
+        "n": 1120,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.10057061340941512,
+        "confusion_matrix": [
+          [
+            0,
+            277,
+            0,
+            0
+          ],
+          [
+            0,
+            282,
+            0,
+            0
+          ],
+          [
+            0,
+            281,
+            0,
+            0
+          ],
+          [
+            0,
+            280,
+            0,
+            0
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "held_out": "sub-01",
+          "all_trials": {
+            "n": 100,
+            "balanced_accuracy": 0.29000000000000004,
+            "macro_f1": 0.22530448384185497,
+            "confusion_matrix": [
+              [
+                3,
+                1,
+                4,
+                17
+              ],
+              [
+                3,
+                1,
+                6,
+                15
+              ],
+              [
+                0,
+                0,
+                5,
+                20
+              ],
+              [
+                1,
+                0,
+                4,
+                20
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-02",
+          "all_trials": {
+            "n": 120,
+            "balanced_accuracy": 0.275,
+            "macro_f1": 0.22034361471861472,
+            "confusion_matrix": [
+              [
+                12,
+                15,
+                0,
+                3
+              ],
+              [
+                6,
+                18,
+                0,
+                6
+              ],
+              [
+                10,
+                18,
+                1,
+                1
+              ],
+              [
+                8,
+                19,
+                1,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-03",
+          "all_trials": {
+            "n": 100,
+            "balanced_accuracy": 0.28,
+            "macro_f1": 0.2480227049029912,
+            "confusion_matrix": [
+              [
+                6,
+                11,
+                7,
+                1
+              ],
+              [
+                3,
+                14,
+                7,
+                1
+              ],
+              [
+                2,
+                15,
+                7,
+                1
+              ],
+              [
+                4,
+                13,
+                7,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-04",
+          "all_trials": {
+            "n": 120,
+            "balanced_accuracy": 0.2833333333333333,
+            "macro_f1": 0.21201428291004945,
+            "confusion_matrix": [
+              [
+                1,
+                27,
+                1,
+                1
+              ],
+              [
+                0,
+                24,
+                2,
+                4
+              ],
+              [
+                0,
+                18,
+                7,
+                5
+              ],
+              [
+                0,
+                17,
+                11,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-05",
+          "all_trials": {
+            "n": 118,
+            "balanced_accuracy": 0.1936781609195402,
+            "macro_f1": 0.15992705924212774,
+            "confusion_matrix": [
+              [
+                14,
+                3,
+                4,
+                9
+              ],
+              [
+                18,
+                2,
+                0,
+                10
+              ],
+              [
+                8,
+                1,
+                1,
+                19
+              ],
+              [
+                18,
+                4,
+                1,
+                6
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-06",
+          "all_trials": {
+            "n": 107,
+            "balanced_accuracy": 0.24537037037037035,
+            "macro_f1": 0.20561143117534095,
+            "confusion_matrix": [
+              [
+                13,
+                1,
+                6,
+                6
+              ],
+              [
+                14,
+                0,
+                8,
+                5
+              ],
+              [
+                10,
+                3,
+                8,
+                6
+              ],
+              [
+                14,
+                0,
+                8,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-07",
+          "all_trials": {
+            "n": 118,
+            "balanced_accuracy": 0.22557471264367815,
+            "macro_f1": 0.17898351648351649,
+            "confusion_matrix": [
+              [
+                2,
+                7,
+                16,
+                4
+              ],
+              [
+                2,
+                9,
+                16,
+                3
+              ],
+              [
+                2,
+                10,
+                16,
+                2
+              ],
+              [
+                0,
+                16,
+                13,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-08",
+          "all_trials": {
+            "n": 100,
+            "balanced_accuracy": 0.3,
+            "macro_f1": 0.29503406708595387,
+            "confusion_matrix": [
+              [
+                7,
+                6,
+                5,
+                7
+              ],
+              [
+                4,
+                10,
+                6,
+                5
+              ],
+              [
+                4,
+                8,
+                9,
+                4
+              ],
+              [
+                8,
+                4,
+                9,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-09",
+          "all_trials": {
+            "n": 119,
+            "balanced_accuracy": 0.2704022988505747,
+            "macro_f1": 0.23964397786861552,
+            "confusion_matrix": [
+              [
+                13,
+                3,
+                3,
+                10
+              ],
+              [
+                11,
+                4,
+                2,
+                13
+              ],
+              [
+                16,
+                6,
+                2,
+                6
+              ],
+              [
+                12,
+                3,
+                2,
+                13
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-10",
+          "all_trials": {
+            "n": 118,
+            "balanced_accuracy": 0.28571428571428575,
+            "macro_f1": 0.21894454253436058,
+            "confusion_matrix": [
+              [
+                4,
+                21,
+                1,
+                2
+              ],
+              [
+                2,
+                25,
+                1,
+                2
+              ],
+              [
+                3,
+                23,
+                3,
+                1
+              ],
+              [
+                6,
+                19,
+                3,
+                2
+              ]
+            ]
+          }
+        }
+      ],
+      "mean_participant_balanced_accuracy": 0.26490731618317825,
+      "permutation": {
+        "n": 0,
+        "statistic": "unweighted mean of per-participant balanced accuracy",
+        "null_mean": null,
+        "null_quantile_95": null,
+        "p_value": null
+      }
+    },
+    "visualized/eeg": {
+      "pooled": {
+        "n": 2268,
+        "balanced_accuracy": 0.2526241348540574,
+        "macro_f1": 0.25241543102761793,
+        "confusion_matrix": [
+          [
+            162,
+            126,
+            144,
+            136
+          ],
+          [
+            153,
+            138,
+            153,
+            123
+          ],
+          [
+            160,
+            134,
+            139,
+            134
+          ],
+          [
+            156,
+            120,
+            156,
+            134
+          ]
+        ],
+        "log_loss": 2.3023262789223784,
+        "multiclass_brier": 1.0153148647931878
+      },
+      "majority": {
+        "n": 2268,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.1001410437235543,
+        "confusion_matrix": [
+          [
+            568,
+            0,
+            0,
+            0
+          ],
+          [
+            567,
+            0,
+            0,
+            0
+          ],
+          [
+            567,
+            0,
+            0,
+            0
+          ],
+          [
+            566,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "held_out": "sub-01",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.24500000000000002,
+            "macro_f1": 0.24173387588021736,
+            "confusion_matrix": [
+              [
+                14,
+                12,
+                15,
+                9
+              ],
+              [
+                10,
+                10,
+                22,
+                8
+              ],
+              [
+                6,
+                18,
+                18,
+                8
+              ],
+              [
+                8,
+                14,
+                21,
+                7
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-02",
+          "all_trials": {
+            "n": 240,
+            "balanced_accuracy": 0.26666666666666666,
+            "macro_f1": 0.1621376811594203,
+            "confusion_matrix": [
+              [
+                55,
+                3,
+                0,
+                2
+              ],
+              [
+                54,
+                3,
+                0,
+                3
+              ],
+              [
+                55,
+                4,
+                0,
+                1
+              ],
+              [
+                52,
+                2,
+                0,
+                6
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-03",
+          "all_trials": {
+            "n": 220,
+            "balanced_accuracy": 0.2545454545454545,
+            "macro_f1": 0.238354736857528,
+            "confusion_matrix": [
+              [
+                23,
+                15,
+                10,
+                7
+              ],
+              [
+                25,
+                19,
+                7,
+                4
+              ],
+              [
+                28,
+                9,
+                9,
+                9
+              ],
+              [
+                20,
+                15,
+                15,
+                5
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-04",
+          "all_trials": {
+            "n": 240,
+            "balanced_accuracy": 0.25416666666666665,
+            "macro_f1": 0.16244206191033422,
+            "confusion_matrix": [
+              [
+                1,
+                1,
+                44,
+                14
+              ],
+              [
+                1,
+                0,
+                46,
+                13
+              ],
+              [
+                0,
+                0,
+                47,
+                13
+              ],
+              [
+                2,
+                0,
+                45,
+                13
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-05",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2504943502824859,
+            "macro_f1": 0.23705929407682846,
+            "confusion_matrix": [
+              [
+                7,
+                15,
+                26,
+                11
+              ],
+              [
+                9,
+                15,
+                30,
+                6
+              ],
+              [
+                6,
+                20,
+                27,
+                7
+              ],
+              [
+                5,
+                17,
+                27,
+                11
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-06",
+          "all_trials": {
+            "n": 214,
+            "balanced_accuracy": 0.2915793151642208,
+            "macro_f1": 0.2512357277063159,
+            "confusion_matrix": [
+              [
+                6,
+                27,
+                1,
+                20
+              ],
+              [
+                7,
+                28,
+                2,
+                16
+              ],
+              [
+                5,
+                23,
+                4,
+                22
+              ],
+              [
+                2,
+                22,
+                5,
+                24
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-07",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.23778248587570622,
+            "macro_f1": 0.2173887799418424,
+            "confusion_matrix": [
+              [
+                8,
+                8,
+                12,
+                32
+              ],
+              [
+                3,
+                14,
+                8,
+                35
+              ],
+              [
+                5,
+                10,
+                4,
+                40
+              ],
+              [
+                9,
+                6,
+                14,
+                31
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-08",
+          "all_trials": {
+            "n": 199,
+            "balanced_accuracy": 0.24061224489795918,
+            "macro_f1": 0.19960756640310676,
+            "confusion_matrix": [
+              [
+                6,
+                32,
+                8,
+                4
+              ],
+              [
+                4,
+                32,
+                7,
+                7
+              ],
+              [
+                11,
+                34,
+                4,
+                1
+              ],
+              [
+                12,
+                28,
+                3,
+                6
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-09",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.22132768361581923,
+            "macro_f1": 0.19116137027529434,
+            "confusion_matrix": [
+              [
+                24,
+                5,
+                0,
+                31
+              ],
+              [
+                26,
+                7,
+                2,
+                24
+              ],
+              [
+                31,
+                4,
+                2,
+                23
+              ],
+              [
+                35,
+                4,
+                1,
+                20
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-10",
+          "all_trials": {
+            "n": 238,
+            "balanced_accuracy": 0.2649717514124294,
+            "macro_f1": 0.2584728724131983,
+            "confusion_matrix": [
+              [
+                18,
+                8,
+                28,
+                6
+              ],
+              [
+                14,
+                10,
+                29,
+                7
+              ],
+              [
+                13,
+                12,
+                24,
+                10
+              ],
+              [
+                11,
+                12,
+                25,
+                11
+              ]
+            ]
+          }
+        }
+      ],
+      "mean_participant_balanced_accuracy": 0.25271466191274083,
+      "permutation": {
+        "n": 0,
+        "statistic": "unweighted mean of per-participant balanced accuracy",
+        "null_mean": null,
+        "null_quantile_95": null,
+        "p_value": null
+      }
+    },
+    "sensitivity/inner_eeg_without_sub-03": {
+      "pooled": {
+        "n": 2049,
+        "balanced_accuracy": 0.26203320295363597,
+        "macro_f1": 0.25997469857239813,
+        "confusion_matrix": [
+          [
+            95,
+            144,
+            149,
+            123
+          ],
+          [
+            105,
+            145,
+            138,
+            125
+          ],
+          [
+            106,
+            125,
+            164,
+            117
+          ],
+          [
+            113,
+            124,
+            143,
+            133
+          ]
+        ],
+        "log_loss": 2.3029922371828455,
+        "multiclass_brier": 1.0191811456664712
+      },
+      "majority": {
+        "n": 2049,
+        "balanced_accuracy": 0.24864863833861672,
+        "macro_f1": 0.17219161877554173,
+        "confusion_matrix": [
+          [
+            58,
+            393,
+            0,
+            60
+          ],
+          [
+            60,
+            393,
+            0,
+            60
+          ],
+          [
+            60,
+            392,
+            0,
+            60
+          ],
+          [
+            60,
+            394,
+            0,
+            59
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "held_out": "sub-01",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.295,
+            "macro_f1": 0.25536773209320635,
+            "confusion_matrix": [
+              [
+                2,
+                25,
+                18,
+                5
+              ],
+              [
+                2,
+                29,
+                13,
+                6
+              ],
+              [
+                5,
+                25,
+                20,
+                0
+              ],
+              [
+                3,
+                26,
+                13,
+                8
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-02",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.25183615819209043,
+            "macro_f1": 0.18105823643179486,
+            "confusion_matrix": [
+              [
+                32,
+                24,
+                4,
+                0
+              ],
+              [
+                32,
+                26,
+                1,
+                0
+              ],
+              [
+                36,
+                22,
+                2,
+                0
+              ],
+              [
+                33,
+                24,
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-04",
+          "all_trials": {
+            "n": 240,
+            "balanced_accuracy": 0.33333333333333337,
+            "macro_f1": 0.31672771155114415,
+            "confusion_matrix": [
+              [
+                13,
+                4,
+                18,
+                25
+              ],
+              [
+                12,
+                10,
+                14,
+                24
+              ],
+              [
+                6,
+                7,
+                25,
+                22
+              ],
+              [
+                9,
+                1,
+                18,
+                32
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-05",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.24180790960451978,
+            "macro_f1": 0.21494454013641756,
+            "confusion_matrix": [
+              [
+                19,
+                36,
+                1,
+                4
+              ],
+              [
+                23,
+                26,
+                3,
+                8
+              ],
+              [
+                27,
+                20,
+                2,
+                10
+              ],
+              [
+                24,
+                23,
+                2,
+                11
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-06",
+          "all_trials": {
+            "n": 215,
+            "balanced_accuracy": 0.27384696016771487,
+            "macro_f1": 0.26848488110984653,
+            "confusion_matrix": [
+              [
+                8,
+                14,
+                15,
+                16
+              ],
+              [
+                6,
+                19,
+                16,
+                13
+              ],
+              [
+                3,
+                14,
+                18,
+                19
+              ],
+              [
+                6,
+                17,
+                17,
+                14
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-07",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.25840395480225986,
+            "macro_f1": 0.20134571443753654,
+            "confusion_matrix": [
+              [
+                6,
+                14,
+                38,
+                2
+              ],
+              [
+                4,
+                14,
+                39,
+                3
+              ],
+              [
+                6,
+                10,
+                41,
+                3
+              ],
+              [
+                6,
+                14,
+                38,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-08",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.22,
+            "macro_f1": 0.18546940820964353,
+            "confusion_matrix": [
+              [
+                9,
+                2,
+                5,
+                34
+              ],
+              [
+                14,
+                3,
+                5,
+                28
+              ],
+              [
+                9,
+                6,
+                5,
+                30
+              ],
+              [
+                16,
+                3,
+                4,
+                27
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-09",
+          "all_trials": {
+            "n": 238,
+            "balanced_accuracy": 0.20862068965517241,
+            "macro_f1": 0.14624013199444233,
+            "confusion_matrix": [
+              [
+                2,
+                14,
+                41,
+                1
+              ],
+              [
+                7,
+                8,
+                43,
+                2
+              ],
+              [
+                11,
+                9,
+                39,
+                1
+              ],
+              [
+                9,
+                9,
+                41,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-10",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.271680790960452,
+            "macro_f1": 0.23500052163026847,
+            "confusion_matrix": [
+              [
+                4,
+                11,
+                9,
+                36
+              ],
+              [
+                5,
+                10,
+                4,
+                41
+              ],
+              [
+                3,
+                12,
+                12,
+                32
+              ],
+              [
+                7,
+                7,
+                7,
+                39
+              ]
+            ]
+          }
+        }
+      ],
+      "mean_participant_balanced_accuracy": 0.26161442185728256,
+      "permutation": {
+        "n": 0,
+        "statistic": "unweighted mean of per-participant balanced accuracy",
+        "null_mean": null,
+        "null_quantile_95": null,
+        "p_value": null
+      }
+    },
+    "exploratory/inner_eeg_within_participant_standardization": {
+      "pooled": {
+        "n": 2228,
+        "balanced_accuracy": 0.26254759208790956,
+        "macro_f1": 0.2627418460472728,
+        "confusion_matrix": [
+          [
+            130,
+            135,
+            130,
+            161
+          ],
+          [
+            143,
+            155,
+            133,
+            127
+          ],
+          [
+            136,
+            135,
+            153,
+            133
+          ],
+          [
+            161,
+            126,
+            123,
+            147
+          ]
+        ],
+        "log_loss": 2.004430839964878,
+        "multiclass_brier": 0.9614276579695255
+      },
+      "majority": {
+        "n": 2228,
+        "balanced_accuracy": 0.24919741626053996,
+        "macro_f1": 0.13424763433759476,
+        "confusion_matrix": [
+          [
+            58,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            498,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ],
+          [
+            60,
+            497,
+            0,
+            0
+          ]
+        ]
+      },
+      "folds": [
+        {
+          "held_out": "sub-01",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.30000000000000004,
+            "macro_f1": 0.2990946646472855,
+            "confusion_matrix": [
+              [
+                9,
+                12,
+                12,
+                17
+              ],
+              [
+                13,
+                17,
+                7,
+                13
+              ],
+              [
+                13,
+                14,
+                15,
+                8
+              ],
+              [
+                14,
+                9,
+                8,
+                19
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-02",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.28439265536723163,
+            "macro_f1": 0.28586956521739126,
+            "confusion_matrix": [
+              [
+                18,
+                11,
+                11,
+                20
+              ],
+              [
+                14,
+                15,
+                12,
+                18
+              ],
+              [
+                10,
+                17,
+                19,
+                14
+              ],
+              [
+                13,
+                18,
+                13,
+                16
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-03",
+          "all_trials": {
+            "n": 179,
+            "balanced_accuracy": 0.2566919191919192,
+            "macro_f1": 0.2594832251082251,
+            "confusion_matrix": [
+              [
+                9,
+                12,
+                6,
+                18
+              ],
+              [
+                15,
+                13,
+                12,
+                5
+              ],
+              [
+                7,
+                9,
+                15,
+                14
+              ],
+              [
+                20,
+                5,
+                10,
+                9
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-04",
+          "all_trials": {
+            "n": 240,
+            "balanced_accuracy": 0.33333333333333337,
+            "macro_f1": 0.3319350204780243,
+            "confusion_matrix": [
+              [
+                19,
+                15,
+                9,
+                17
+              ],
+              [
+                16,
+                25,
+                11,
+                8
+              ],
+              [
+                13,
+                18,
+                19,
+                10
+              ],
+              [
+                15,
+                15,
+                13,
+                17
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-05",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.20077683615819208,
+            "macro_f1": 0.19955165688812748,
+            "confusion_matrix": [
+              [
+                8,
+                21,
+                19,
+                12
+              ],
+              [
+                12,
+                10,
+                24,
+                14
+              ],
+              [
+                17,
+                14,
+                11,
+                17
+              ],
+              [
+                12,
+                14,
+                15,
+                19
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-06",
+          "all_trials": {
+            "n": 215,
+            "balanced_accuracy": 0.29306429070580015,
+            "macro_f1": 0.29398405231201136,
+            "confusion_matrix": [
+              [
+                16,
+                9,
+                11,
+                17
+              ],
+              [
+                10,
+                17,
+                14,
+                13
+              ],
+              [
+                15,
+                10,
+                15,
+                14
+              ],
+              [
+                12,
+                12,
+                15,
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-07",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.2382062146892655,
+            "macro_f1": 0.23744320219398796,
+            "confusion_matrix": [
+              [
+                16,
+                17,
+                11,
+                16
+              ],
+              [
+                15,
+                15,
+                21,
+                9
+              ],
+              [
+                16,
+                11,
+                16,
+                17
+              ],
+              [
+                24,
+                14,
+                11,
+                10
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-08",
+          "all_trials": {
+            "n": 200,
+            "balanced_accuracy": 0.275,
+            "macro_f1": 0.2743376154154958,
+            "confusion_matrix": [
+              [
+                13,
+                10,
+                16,
+                11
+              ],
+              [
+                14,
+                12,
+                11,
+                13
+              ],
+              [
+                6,
+                14,
+                17,
+                13
+              ],
+              [
+                11,
+                14,
+                12,
+                13
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-09",
+          "all_trials": {
+            "n": 238,
+            "balanced_accuracy": 0.18462643678160917,
+            "macro_f1": 0.1852936446421597,
+            "confusion_matrix": [
+              [
+                9,
+                15,
+                14,
+                20
+              ],
+              [
+                20,
+                15,
+                11,
+                14
+              ],
+              [
+                25,
+                13,
+                8,
+                14
+              ],
+              [
+                19,
+                15,
+                14,
+                12
+              ]
+            ]
+          }
+        },
+        {
+          "held_out": "sub-10",
+          "all_trials": {
+            "n": 239,
+            "balanced_accuracy": 0.26793785310734464,
+            "macro_f1": 0.26812625826862235,
+            "confusion_matrix": [
+              [
+                13,
+                13,
+                21,
+                13
+              ],
+              [
+                14,
+                16,
+                10,
+                20
+              ],
+              [
+                14,
+                15,
+                18,
+                12
+              ],
+              [
+                21,
+                10,
+                12,
+                17
+              ]
+            ]
+          }
+        }
+      ],
+      "mean_participant_balanced_accuracy": 0.2634029539334696,
+      "permutation": {
+        "n": 0,
+        "statistic": "unweighted mean of per-participant balanced accuracy",
+        "null_mean": null,
+        "null_quantile_95": null,
+        "p_value": null
+      }
+    }
+  },
+  "runtime_seconds": 2897.4,
+  "scope": "Leave-one-subject-out on ten participants of one public dataset; four instructed words; no new recordings, no intent detection, no spontaneous thought decoding",
+  "config": {
+    "action_window_seconds": [
+      0.5,
+      2.5
+    ],
+    "cue_window_seconds": [
+      0.05,
+      0.45
+    ],
+    "eeg_bands_hz": [
+      [
+        4,
+        8
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        13,
+        30
+      ]
+    ],
+    "model": "StandardScaler + balanced LogisticRegression C=1",
+    "tuning": "none",
+    "alpha": 0.05,
+    "primary": "inner/eeg",
+    "tested_controls": [
+      "inner/eog",
+      "inner/emg",
+      "inner/cue_eeg"
+    ]
+  }
+}

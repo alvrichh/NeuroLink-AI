@@ -2,7 +2,9 @@
 
 [Español](../../research/is02-plan.md)
 
-**Status (2026-12-10): FROZEN before execution.** The project owner approved the proposed choices. This file, the [dataset lock, runner and tests](../../../experiments/is02/) were committed before any model was fitted on real labels. Up to this commit the only computations were: downloading and checksum-verifying the 30 locked files, extracting features, the event audit below, and one rehearsal of the whole pipeline on **shuffled labels**. The lock and audit were prepared and checked by the project's AI assistant; they have not been independently reviewed.
+**Executed 2026-12-10 at the freezing commit: [report](../../../experiments/is02/reports/loso-10.md).** Primary p = 0.06; no evidence of transfer across people.
+
+**Status at freeze (2026-12-10): FROZEN before execution.** The project owner approved the proposed choices. This file, the [dataset lock, runner and tests](../../../experiments/is02/) were committed before any model was fitted on real labels. Up to this commit the only computations were: downloading and checksum-verifying the 30 locked files, extracting features, the event audit below, and one rehearsal of the whole pipeline on **shuffled labels**. The lock and audit were prepared and checked by the project's AI assistant; they have not been independently reviewed.
 
 ## Why this is the next step
 

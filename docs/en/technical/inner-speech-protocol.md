@@ -2,6 +2,8 @@
 
 [Español](../../technical/inner-speech-protocol.md)
 
+**IS-02 status (2026-12-10): executed.** Leave-one-subject-out on ten participants with the unchanged IS-01 pipeline and a plan frozen beforehand: mean balanced accuracy 26.31%, permutation p=0.06 (999 permutations). No evidence of transfer across people. [Report](../../../experiments/is02/reports/loso-10.md).
+
 **IS-01 status (2026-11-12): real-EEG pilot executed**, one participant, three held-out sessions, 200 inner-speech trials. Pooled balanced accuracy 26.5%, macro-F1 0.2637; permutation p=0.46 for the mean session score (199 permutations). No evidence of above-chance performance. Subject generalization and neural privacy-firewall validation remain pending.
 
 [Reproducible implementation](../../../experiments/is01/README.md) · [Results and limitations](../../../experiments/is01/reports/pilot-sub01.md).

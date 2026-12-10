@@ -7,7 +7,7 @@ Aquí se documenta **por qué investigamos, qué se sabe realmente y cómo avanz
 - [Referencias y datasets](references.md)
 - [Dataset de habla interna](inner-speech-datasets.md)
 - [Hoja de ruta](roadmap.md)
-- [IS-02: plan entre participantes (borrador, sin ejecutar)](is02-plan.md)
+- [IS-02: plan entre participantes (congelado y ejecutado)](is02-plan.md)
 - [Decisiones y preguntas abiertas](decisions.md)
 
 [Hoja de ruta actual](../../diagrams/tres-fases.md)

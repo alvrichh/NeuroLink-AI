@@ -2,7 +2,9 @@
 
 [English](../en/research/is02-plan.md)
 
-**Estado (2026-12-10): CONGELADO antes de la ejecución.** El responsable del proyecto aprobó las opciones propuestas. Este archivo y el [bloqueo del dataset, el runner y los tests](../../experiments/is02/) se publicaron antes de ajustar ningún modelo con etiquetas reales. Hasta este commit solo se había hecho lo siguiente: descargar y verificar por checksum los 30 archivos bloqueados, extraer características, la auditoría de eventos de más abajo y un ensayo de todo el pipeline con **etiquetas barajadas**. El bloqueo y la auditoría los preparó y comprobó el asistente de IA del proyecto; no han tenido revisión independiente.
+**Ejecutado el 2026-12-10 en el commit de congelación: [informe](../../experiments/is02/reports/loso-10.md) (inglés).** p principal = 0,06; sin evidencia de transferencia entre personas.
+
+**Estado al congelar (2026-12-10): CONGELADO antes de la ejecución.** El responsable del proyecto aprobó las opciones propuestas. Este archivo y el [bloqueo del dataset, el runner y los tests](../../experiments/is02/) se publicaron antes de ajustar ningún modelo con etiquetas reales. Hasta este commit solo se había hecho lo siguiente: descargar y verificar por checksum los 30 archivos bloqueados, extraer características, la auditoría de eventos de más abajo y un ensayo de todo el pipeline con **etiquetas barajadas**. El bloqueo y la auditoría los preparó y comprobó el asistente de IA del proyecto; no han tenido revisión independiente.
 
 ## Por qué es el siguiente paso
 

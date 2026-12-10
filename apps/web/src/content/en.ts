@@ -30,7 +30,7 @@ export const en = {
     githubLong: "View on GitHub",
     newTab: "opens in a new tab",
     stage: "Research stage",
-    stageNote: "EEG pilot completed",
+    stageNote: "Two EEG baselines · no effect",
     conceptual: "Conceptual illustration",
     notData: "not recorded data",
     photograph: "Photograph",
@@ -435,7 +435,7 @@ export const en = {
         input: "Clean epochs",
         output: "Candidate + uncertainty",
         reference: "Baselines: LDA, logistic regression, SVM, evaluated on held-out sessions and subjects.",
-        statusNote: "IS-01 pilot completed: 26.5% balanced accuracy, p = 0.46. No evidence of above-chance performance; cross-subject evaluation pending.",
+        statusNote: "IS-01 (one participant): 26.5%, p = 0.46. IS-02 (ten participants, one held out at a time): 26.31%, p = 0.06. No evidence of above-chance performance in either.",
       },
       firewall: {
         label: "Privacy Firewall",
@@ -707,7 +707,7 @@ export const en = {
         deliverable:
           "Four-class classification of imagined Spanish words on the Nieto et al. recordings, then generalisation and artifact tests.",
         gate: "Balanced accuracy and macro-F1 on held-out subjects and sessions, with negative controls.",
-        note: "IS-01 pilot completed: 26.5% balanced accuracy, p = 0.46. No evidence of above-chance performance; cross-subject evaluation pending.",
+        note: "IS-01 (one participant): 26.5%, p = 0.46. IS-02 (ten participants, one held out at a time): 26.31%, p = 0.06. No evidence of above-chance performance in either.",
       },
       {
         id: "NPF-01",
