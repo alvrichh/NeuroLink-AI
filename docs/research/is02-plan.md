@@ -1,8 +1,8 @@
-# IS-02 — evaluación entre participantes (borrador del plan)
+# IS-02 — evaluación entre participantes (plan congelado)
 
 [English](../en/research/is02-plan.md)
 
-**Estado (2026-12-10): borrador en revisión. Sin ejecutar. No se ha descargado ningún dato, no se ha ajustado ningún modelo y no existe ningún resultado.** Nada de este documento puede presentarse como evidencia. El plan solo será vinculante cuando se cierren las decisiones abiertas, se revise un bloqueo del dataset y este archivo se marque como *congelado* en un commit **anterior** a cualquier cálculo de puntuaciones.
+**Estado (2026-12-10): CONGELADO antes de la ejecución.** El responsable del proyecto aprobó las opciones propuestas. Este archivo y el [bloqueo del dataset, el runner y los tests](../../experiments/is02/) se publicaron antes de ajustar ningún modelo con etiquetas reales. Hasta este commit solo se había hecho lo siguiente: descargar y verificar por checksum los 30 archivos bloqueados, extraer características, la auditoría de eventos de más abajo y un ensayo de todo el pipeline con **etiquetas barajadas**. El bloqueo y la auditoría los preparó y comprobó el asistente de IA del proyecto; no han tenido revisión independiente.
 
 ## Por qué es el siguiente paso
 
@@ -31,13 +31,13 @@ Reutilizar las decisiones del piloto elimina los grados de libertad que podrían
 1. **Unidad de generalización.** Leave-one-subject-out: cada fold reserva *todas* las sesiones de un participante. El escalado y el clasificador se ajustan solo con los demás participantes.
 2. **Bloqueo del dataset.** Un nuevo `dataset-lock.json` con los archivos BDF de habla interna de todos los participantes, con tamaños, hashes MD5 e identificadores de versión de S3 tomados del commit fijado. El bloqueo de IS-01 no se modifica.
 3. **Auditoría de eventos de cada archivo.** La tabla de ensayos aceptados y rechazados y de recuentos de eventos se genera y revisa para todos los participantes antes de ajustar ningún modelo. Las secuencias incompletas o mal formadas se excluyen; nunca se reconstruyen.
-4. **Participante 3.** Los autores del dataset documentan correcciones de condición para este participante. Deben leerse en la fuente primaria, anotarse en el bloqueo y aplicarse mediante una regla explícita y probada. Junto al resultado principal se publica un análisis de sensibilidad sin el participante 3.
+4. **Participante 3.** El código de procesamiento de los autores ([`AdHoc_modification.py`](https://github.com/N-Nieto/Inner_Speech_Dataset/blob/3bd761aa4544b612352a52bae5094be75ba238c8/Python_Processing/lib/AdHoc_modification.py)) indica que en la sesión 1 este participante realizó la condición visualizada en lugar de habla interna en las filas 80–119 de su tabla de eventos de 200 filas, y las reetiqueta. Esas filas son el segundo bloque de habla interna. Un ensayo de esa sesión carece de marcador de inicio: los autores lo reconstruyen y nosotros lo excluimos, así que la numeración se desplaza una fila. Por eso la regla selecciona «el segundo bloque de habla interna de sub-03/ses-01» (40 ensayos) y se niega a ejecutarse si la estructura de bloques no es la documentada. Junto al resultado principal se publica un análisis de sensibilidad sin el participante 3.
 
 ## Análisis principal
 
 - **Estimando:** exactitud equilibrada en participantes reservados, cuatro clases, azar 25 %.
 - **Estadístico:** media no ponderada de la exactitud equilibrada por participante (cada persona cuenta una vez, tenga los ensayos que tenga).
-- **Contraste:** permutaciones de etiquetas dentro de cada bloque participante/sesión/condición con reajuste completo del pipeline; p = (1 + nulos ≥ observado) / (B + 1); unilateral; α = 0,05 (propuesta, por confirmar); semilla fija registrada en el plan congelado.
+- **Contraste:** permutaciones de etiquetas dentro de cada bloque participante/sesión/condición con reajuste completo del pipeline; p = (1 + nulos ≥ observado) / (B + 1); unilateral; α = 0,05; semilla 20261210; **B = 999**.
 - **Se publica sea cual sea el resultado:** la puntuación de cada participante, la matriz de confusión agrupada, macro-F1, pérdida logarítmica y Brier, la tabla de auditoría y todos los controles.
 
 Solo este análisis respalda una afirmación. Que un participante puntúe alto no es un hallazgo; tampoco lo es que un control puntúe más o menos que el EEG.
@@ -52,12 +52,26 @@ Solo este análisis respalda una afirmación. Que un participante puntúe alto n
 
 En todos los casos: cuatro palabras indicadas en un laboratorio no son habla interna libre, y nada de esto valida la detección de intención, una contraseña mental ni un firewall de privacidad (eso es NPF-02, que necesita sus propios datos).
 
-## Decisiones abiertas (a cerrar antes de congelar)
+## Decisiones cerradas al congelar
 
-1. **Número de permutaciones B.** IS-01 usó 199. Un B mayor afina el valor p pero multiplica el tiempo de cálculo por el número de folds. Propuesta: medir un reajuste completo con el volumen real de datos sin mirar puntuaciones y fijar B después.
-2. **Presupuesto de disco y memoria.** El catálogo de NEMAR indica 24,6 GB para todo el dataset y todas las condiciones; el tamaño exacto del subconjunto de habla interna saldrá del nuevo bloqueo.
-3. **Análisis secundario: estandarización por participante.** Estandarizar las características de un participante reservado con sus propias estadísticas sin etiquetas es una opción para la transferencia entre sujetos, pero utiliza datos del participante de prueba. Propuesta: mantener como principal el escalado estricto solo con entrenamiento y publicar la alternativa como resultado exploratorio claramente etiquetado, o descartarla.
-4. **Regla de parada.** Una única ejecución del plan congelado. Cualquier cambio posterior de características o modelo es un experimento nuevo con otro identificador, no una repetición de IS-02.
+1. **Permutaciones.** El ensayo con etiquetas barajadas tardó 67 s para 8 permutaciones de cuatro contrastes en 4 núcleos. B = 999 para el contraste principal; 199 para cada contraste de control.
+2. **Controles «claramente sobre el azar».** Los clasificadores de solo EOG, solo EMG y EEG en la ventana de la pista reciben el mismo contraste por permutación (199 permutaciones, misma semilla y bloques). Un control cuenta como superior al azar cuando su p < 0,05, sin corrección. Estos tres contrastes son descriptivos: deciden qué fila de la tabla anterior se aplica y no respaldan ninguna afirmación propia. Las condiciones pronunciada y visualizada se publican solo como puntuaciones.
+3. **Estandarización por participante**: se incluye solo como puntuación exploratoria, sin contraste, indicando que usa datos sin etiquetas del participante reservado.
+4. **Sensibilidad sin el participante 3**: solo puntuación, sin contraste.
+5. **Datos.** 30 archivos en bruto, 19.624.683.765 bytes; cada uno se descarga, se verifica con MD5, se reduce a características por ensayo y se borra. Las características quedan en local y no se publican.
+6. **Una única ejecución.** El runner se niega a sobrescribir su salida. Si una ejecución falla antes de escribir, se repite el mismo commit con la misma semilla; el resultado es determinista. Cualquier cambio de características, modelo o reglas es un experimento nuevo con otro identificador.
+
+## Auditoría de eventos (calculada antes de congelar; solo recuentos)
+
+| | Ensayos |
+| --- | ---: |
+| Secuencias completas aceptadas | 5.616 |
+| Excluidos por secuencia incompleta | 20 |
+| Habla interna tras la corrección del participante 3 | 2.228 |
+| Pronunciada | 1.120 |
+| Visualizada (incluye 40 reetiquetados) | 2.268 |
+
+La documentación del dataset indica 5.640 ensayos; los 4 restantes no tienen marcador de clase en el registro en bruto y no pueden etiquetarse. Los tres archivos de sub-01 reproducen exactamente la auditoría de IS-01 (500 aceptados, 200 de habla interna). Los recuentos por archivo están en el informe.
 
 ## Fuera de alcance
 

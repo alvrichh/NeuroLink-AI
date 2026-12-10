@@ -1,0 +1,193 @@
+{
+  "dataset": "ds003626",
+  "version": "2.1.2",
+  "commit": "d96743351ae4e5d0ee7a1384320ea8d52a2ce698",
+  "license": "CC0",
+  "notes": [
+    "Sizes and MD5 hashes are the git-annex keys of the pinned commit; each S3 versionId is the object version whose size and ETag equal that key.",
+    "The three sub-01 entries are byte-identical to experiments/is01/dataset-lock.json.",
+    "sub-03/ses-01: the dataset authors report that the participant performed the visualized condition instead of inner speech for trials 80-119 (0-based, session order). Source: N-Nieto/Inner_Speech_Dataset, Python_Processing/lib/AdHoc_modification.py at commit 3bd761aa4544b612352a52bae5094be75ba238c8."
+  ],
+  "files": [
+    {
+      "path": "sub-01/ses-01/eeg/sub-01_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 771058176,
+      "md5": "99304b3e9f43792d625ad36cf4153f3e",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-01/ses-01/eeg/sub-01_ses-01_task-innerspeech_eeg.bdf?versionId=_epuv8s0yl8cjb4l5uTKzAXIwzu4zBec"
+    },
+    {
+      "path": "sub-01/ses-02/eeg/sub-01_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 702878208,
+      "md5": "e0ba741cc1f219f8a11c5ef183e6efc2",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-01/ses-02/eeg/sub-01_ses-02_task-innerspeech_eeg.bdf?versionId=Qe7z_MsozLj.Ly7NI8BeFdsTZ2hUxEmb"
+    },
+    {
+      "path": "sub-01/ses-03/eeg/sub-01_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 408271605,
+      "md5": "4de9738d5fcc3fa13d2f522715bc9221",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-01/ses-03/eeg/sub-01_ses-03_task-innerspeech_eeg.bdf?versionId=m1p8GPQ8WV8w9lL8pDWXYVU0RNTIAKs7"
+    },
+    {
+      "path": "sub-02/ses-01/eeg/sub-02_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 686464512,
+      "md5": "8c682af8b679705be2462aae5a198ed2",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-02/ses-01/eeg/sub-02_ses-01_task-innerspeech_eeg.bdf?versionId=wsGY0qgCdD_n9qOdfW.htUHoLZgOE8Jy"
+    },
+    {
+      "path": "sub-02/ses-02/eeg/sub-02_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 695723520,
+      "md5": "3c6eb2046eb2908e26a10a7d0b1c6e80",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-02/ses-02/eeg/sub-02_ses-02_task-innerspeech_eeg.bdf?versionId=LXHoN.ne550ZPJdAVUEAEVpo21kepQVa"
+    },
+    {
+      "path": "sub-02/ses-03/eeg/sub-02_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 691935744,
+      "md5": "83b25f16b2cde9299a09f9a362276f7b",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-02/ses-03/eeg/sub-02_ses-03_task-innerspeech_eeg.bdf?versionId=6vk8fwEVUZ_lUH7tHsinmPcjIdxiZ_C5"
+    },
+    {
+      "path": "sub-03/ses-01/eeg/sub-03_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 686885376,
+      "md5": "85e93049ac0bda6382786c259a60473a",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-03/ses-01/eeg/sub-03_ses-01_task-innerspeech_eeg.bdf?versionId=jR3I63cjRGYyjytOxhdJwGJI9tq7EbWW"
+    },
+    {
+      "path": "sub-03/ses-02/eeg/sub-03_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 688568832,
+      "md5": "ef23d403e44db7ea100f88050d2462ba",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-03/ses-02/eeg/sub-03_ses-02_task-innerspeech_eeg.bdf?versionId=Q5vpLayFJyBHrYPQQOQJ9TF12mbHydxb"
+    },
+    {
+      "path": "sub-03/ses-03/eeg/sub-03_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 404064768,
+      "md5": "2bddd960328f3aab62a9b6868e04a45c",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-03/ses-03/eeg/sub-03_ses-03_task-innerspeech_eeg.bdf?versionId=kq46KiDc4GyGNuL_iG41JAjhP3hdv05_"
+    },
+    {
+      "path": "sub-04/ses-01/eeg/sub-04_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 680993280,
+      "md5": "96015fbc1b1970bbda52a5c37a0f221e",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-04/ses-01/eeg/sub-04_ses-01_task-innerspeech_eeg.bdf?versionId=C7UmGnHLRNKerf7eG9ccufxagJ7_bu3P"
+    },
+    {
+      "path": "sub-04/ses-02/eeg/sub-04_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 693619200,
+      "md5": "0586a84ba9be6c8cd491c3ab40850406",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-04/ses-02/eeg/sub-04_ses-02_task-innerspeech_eeg.bdf?versionId=x1PERv0gt9xIT9fnFm1Hgt5CKwxLac.Y"
+    },
+    {
+      "path": "sub-04/ses-03/eeg/sub-04_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 689410560,
+      "md5": "3998c605c586d429323c14fa66f8fb74",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-04/ses-03/eeg/sub-04_ses-03_task-innerspeech_eeg.bdf?versionId=ViMCzuvIQ67jj1S0LCYnSQ1vJo7Gz.IU"
+    },
+    {
+      "path": "sub-05/ses-01/eeg/sub-05_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 683097600,
+      "md5": "da31613d283c49beefad7e3b9b822942",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-05/ses-01/eeg/sub-05_ses-01_task-innerspeech_eeg.bdf?versionId=0BEf0JTw3FX6sygZGIKtTBEfQCtXu5nL"
+    },
+    {
+      "path": "sub-05/ses-02/eeg/sub-05_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 678468096,
+      "md5": "b026e597870da201279ace6cafd889d3",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-05/ses-02/eeg/sub-05_ses-02_task-innerspeech_eeg.bdf?versionId=epBjlFYKk6hpwEVWJJNj33r5BdvqOH2Q"
+    },
+    {
+      "path": "sub-05/ses-03/eeg/sub-05_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 696565248,
+      "md5": "926ada65b905eb37d48e1218b81bea23",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-05/ses-03/eeg/sub-05_ses-03_task-innerspeech_eeg.bdf?versionId=d6Jj7WxEQPaJfQV8vJ6XzgcqC0dbliWO"
+    },
+    {
+      "path": "sub-06/ses-01/eeg/sub-06_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 677205504,
+      "md5": "12ab441a598ac8842259a6676c481d9c",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-06/ses-01/eeg/sub-06_ses-01_task-innerspeech_eeg.bdf?versionId=8yxAvrEcWxGN5PBCZRLcpGdXG0FvUZ8u"
+    },
+    {
+      "path": "sub-06/ses-02/eeg/sub-06_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 686885376,
+      "md5": "e82f2fde3a7c964e4892914e12ea738e",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-06/ses-02/eeg/sub-06_ses-02_task-innerspeech_eeg.bdf?versionId=DRmP6s09Khf1VgapYGeRERkuv6T2AJHq"
+    },
+    {
+      "path": "sub-06/ses-03/eeg/sub-06_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 503388672,
+      "md5": "2f3c8f1608e382ccbb521b58ab335e9e",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-06/ses-03/eeg/sub-06_ses-03_task-innerspeech_eeg.bdf?versionId=yfCFiCsKR5tJoIw_T2tPm2Pfd2eRwYWT"
+    },
+    {
+      "path": "sub-07/ses-01/eeg/sub-07_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 679730688,
+      "md5": "40a15d7ec000bfb2aa2ec3dbeac0f375",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-07/ses-01/eeg/sub-07_ses-01_task-innerspeech_eeg.bdf?versionId=_mXWBEYVtzIdwPoRNBDOKkHJeLortLRQ"
+    },
+    {
+      "path": "sub-07/ses-02/eeg/sub-07_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 676363776,
+      "md5": "58937c030cd46bc5dcb066c3f213891b",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-07/ses-02/eeg/sub-07_ses-02_task-innerspeech_eeg.bdf?versionId=lkK7d_PJPdSCaeHQGjcNzDe4sEuGKjY."
+    },
+    {
+      "path": "sub-07/ses-03/eeg/sub-07_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 696565248,
+      "md5": "6d8a5ebdaf1eefab751a1c3f25d211a6",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-07/ses-03/eeg/sub-07_ses-03_task-innerspeech_eeg.bdf?versionId=_7UN7upGYBUmVm47ZKPbtacaLx_sefVv"
+    },
+    {
+      "path": "sub-08/ses-01/eeg/sub-08_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 681414144,
+      "md5": "4e6882869e3f3971fa4a3f96b2f43238",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-08/ses-01/eeg/sub-08_ses-01_task-innerspeech_eeg.bdf?versionId=Z8XGw28ilJjOu.1gmo7fcIbd_pYJ04kZ"
+    },
+    {
+      "path": "sub-08/ses-02/eeg/sub-08_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 694881792,
+      "md5": "f598033aff3ae7123a3d8f040c197bd0",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-08/ses-02/eeg/sub-08_ses-02_task-innerspeech_eeg.bdf?versionId=uN6TnudQugx3CZkrlcAUPO.AFByExCDR"
+    },
+    {
+      "path": "sub-08/ses-03/eeg/sub-08_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 404064768,
+      "md5": "9232720390413dabde6cc91c02997861",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-08/ses-03/eeg/sub-08_ses-03_task-innerspeech_eeg.bdf?versionId=cZS95JgnCPbriUOsE9pIoTGFfNha4UlS"
+    },
+    {
+      "path": "sub-09/ses-01/eeg/sub-09_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 683939328,
+      "md5": "6785968ed8607bbe96a5e001887667c2",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-09/ses-01/eeg/sub-09_ses-01_task-innerspeech_eeg.bdf?versionId=xfvQYuEAv.pnIxs5lb0duXeNvxjqt.2V"
+    },
+    {
+      "path": "sub-09/ses-02/eeg/sub-09_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 672155136,
+      "md5": "df08d244e06c66fa8f03cb7551c4a699",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-09/ses-02/eeg/sub-09_ses-02_task-innerspeech_eeg.bdf?versionId=.a8_36qvVjE8nj8ahuq9kPphIgijxEEY"
+    },
+    {
+      "path": "sub-09/ses-03/eeg/sub-09_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 681414144,
+      "md5": "3627c0e6e8707f6c91ebc79b908b0bee",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-09/ses-03/eeg/sub-09_ses-03_task-innerspeech_eeg.bdf?versionId=1tPi3BnQH1J089j1iqWdXrxRsf61xRUE"
+    },
+    {
+      "path": "sub-10/ses-01/eeg/sub-10_ses-01_task-innerspeech_eeg.bdf",
+      "bytes": 673838592,
+      "md5": "47da206a83bfb09136d2b1cd86c0a608",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-10/ses-01/eeg/sub-10_ses-01_task-innerspeech_eeg.bdf?versionId=quZuW7ovT5OBjCt.1uNy.p4O1lppdQyc"
+    },
+    {
+      "path": "sub-10/ses-02/eeg/sub-10_ses-02_task-innerspeech_eeg.bdf",
+      "bytes": 680572416,
+      "md5": "93060eb64ff46412ec33b7ffe37f35bf",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-10/ses-02/eeg/sub-10_ses-02_task-innerspeech_eeg.bdf?versionId=EuqcS67GTlQcXdNJMyaJ.4dLGdbITPPO"
+    },
+    {
+      "path": "sub-10/ses-03/eeg/sub-10_ses-03_task-innerspeech_eeg.bdf",
+      "bytes": 674259456,
+      "md5": "654b1a0b75b52080b2d5187c4a458d1a",
+      "url": "https://s3.amazonaws.com/openneuro.org/ds003626/sub-10/ses-03/eeg/sub-10_ses-03_task-innerspeech_eeg.bdf?versionId=idbyHT_VGW.skMLBa6R7Ms0F..JexW3h"
+    }
+  ]
+}
