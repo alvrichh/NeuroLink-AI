@@ -37,7 +37,7 @@ Reutilizar las decisiones del piloto elimina los grados de libertad que podrían
 
 - **Estimando:** exactitud equilibrada en participantes reservados, cuatro clases, azar 25 %.
 - **Estadístico:** media no ponderada de la exactitud equilibrada por participante (cada persona cuenta una vez, tenga los ensayos que tenga).
-- **Contraste:** permutaciones de etiquetas dentro de cada bloque participante/sesión/condición con reajuste completo del pipeline; p = (1 + nulos ≥ observado) / (B + 1); unilateral; α = 0,05; semilla fija registrada en el plan congelado.
+- **Contraste:** permutaciones de etiquetas dentro de cada bloque participante/sesión/condición con reajuste completo del pipeline; p = (1 + nulos ≥ observado) / (B + 1); unilateral; α = 0,05 (propuesta, por confirmar); semilla fija registrada en el plan congelado.
 - **Se publica sea cual sea el resultado:** la puntuación de cada participante, la matriz de confusión agrupada, macro-F1, pérdida logarítmica y Brier, la tabla de auditoría y todos los controles.
 
 Solo este análisis respalda una afirmación. Que un participante puntúe alto no es un hallazgo; tampoco lo es que un control puntúe más o menos que el EEG.
@@ -56,7 +56,7 @@ En todos los casos: cuatro palabras indicadas en un laboratorio no son habla int
 
 1. **Número de permutaciones B.** IS-01 usó 199. Un B mayor afina el valor p pero multiplica el tiempo de cálculo por el número de folds. Propuesta: medir un reajuste completo con el volumen real de datos sin mirar puntuaciones y fijar B después.
 2. **Presupuesto de disco y memoria.** El catálogo de NEMAR indica 24,6 GB para todo el dataset y todas las condiciones; el tamaño exacto del subconjunto de habla interna saldrá del nuevo bloqueo.
-3. **Análisis secundario: estandarización por participante.** Estandarizar las características de un participante reservado con sus propias estadísticas sin etiquetas suele ayudar en EEG entre sujetos, pero utiliza datos del participante de prueba. Propuesta: mantener como principal el escalado estricto solo con entrenamiento y publicar la alternativa como resultado exploratorio claramente etiquetado, o descartarla.
+3. **Análisis secundario: estandarización por participante.** Estandarizar las características de un participante reservado con sus propias estadísticas sin etiquetas es una opción para la transferencia entre sujetos, pero utiliza datos del participante de prueba. Propuesta: mantener como principal el escalado estricto solo con entrenamiento y publicar la alternativa como resultado exploratorio claramente etiquetado, o descartarla.
 4. **Regla de parada.** Una única ejecución del plan congelado. Cualquier cambio posterior de características o modelo es un experimento nuevo con otro identificador, no una repetición de IS-02.
 
 ## Fuera de alcance

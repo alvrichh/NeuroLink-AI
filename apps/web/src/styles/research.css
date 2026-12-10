@@ -254,14 +254,17 @@
   font-variant-numeric: tabular-nums;
   color: var(--ink);
 }
-.pilot__chance,
-.pilot__axis {
+.pilot__chance {
   position: absolute;
   left: calc(var(--label) + 1rem);
   right: calc(var(--value) + 1rem);
   pointer-events: none;
 }
 .pilot__chance { top: 0; height: 1rem; }
+.pilot__rows { display: grid; gap: 0.625rem; }
+.pilot__axis span { position: absolute; top: 0.375rem; transform: translateX(-50%); }
+.pilot__axis span:first-child { transform: none; }
+.pilot__axis span:last-child { transform: translateX(-100%); }
 .pilot__chance span {
   position: absolute;
   left: var(--chance);
@@ -282,9 +285,8 @@
   border-left: 1.5px solid var(--ink);
 }
 .pilot__axis {
-  position: static;
-  display: flex;
-  justify-content: space-between;
+  position: relative;
+  height: 1.25rem;
   margin-left: calc(var(--label) + 1rem);
   margin-right: calc(var(--value) + 1rem);
   padding-top: 0.25rem;
@@ -363,3 +365,8 @@
 
 .explore__go { grid-row: 2; grid-column: 2; align-self: center; }
 .explore:not(:last-child) { padding-bottom: 0; }
+
+.explore__card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.article-sections:empty { display: none; }
+.research-article + .section:not(.explore) { padding-top: clamp(1rem, 3vw, 2.5rem); }
+.research-article:has(+ .section:not(.explore)) { padding-bottom: 0; }

@@ -35,38 +35,8 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
           "text": "La implementación enlazada fija dependencias, versión del dataset, tamaños y hashes de archivos, ventanas, semillas y pruebas de software. El informe conserva métricas agregadas y procedencia del código ejecutado. Los tests sintéticos verifican el software; no añaden evidencia de decodificación neuronal."
         }
       ],
-      "columns": [
-        "Análisis",
-        "Balanced accuracy",
-        "Macro-F1"
-      ],
-      "rows": [
-        [
-          "EEG · habla interna",
-          "26,5 %",
-          "0,2637"
-        ],
-        [
-          "Baseline mayoritario",
-          "25,0 %",
-          "0,1000"
-        ],
-        [
-          "EOG solo",
-          "28,5 %",
-          "0,2801"
-        ],
-        [
-          "EMG solo",
-          "27,5 %",
-          "0,2624"
-        ],
-        [
-          "EEG durante pista visual",
-          "21,0 %",
-          "0,2097"
-        ]
-      ]
+      "columns": [],
+      "rows": []
     },
     "innerSpeech": {
       "title": "Hablar conmigo o hablar a la IA",
@@ -176,38 +146,8 @@ export const articles: Record<Locale, Record<PageId, Article>> = {
           "text": "The linked implementation fixes dependencies, dataset version, file sizes and hashes, windows, seeds and software tests. The report preserves aggregate metrics and provenance of the executed source. Synthetic tests verify software; they do not add evidence of neural decoding."
         }
       ],
-      "columns": [
-        "Analysis",
-        "Balanced accuracy",
-        "Macro-F1"
-      ],
-      "rows": [
-        [
-          "EEG · inner speech",
-          "26.5%",
-          "0.2637"
-        ],
-        [
-          "Majority baseline",
-          "25.0%",
-          "0.1000"
-        ],
-        [
-          "EOG only",
-          "28.5%",
-          "0.2801"
-        ],
-        [
-          "EMG only",
-          "27.5%",
-          "0.2624"
-        ],
-        [
-          "EEG during visual cue",
-          "21.0%",
-          "0.2097"
-        ]
-      ]
+      "columns": [],
+      "rows": []
     },
     "innerSpeech": {
       "title": "Talking to myself or to an AI",

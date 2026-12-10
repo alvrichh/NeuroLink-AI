@@ -5,8 +5,9 @@ import type { Locale } from "./links.ts";
  *
  * Every number here is copied from
  * `experiments/is01/reports/pilot-sub01.json`; `pilot.test.ts` fails if the
- * two ever disagree. Nothing on the site may state a pilot value that is not
- * in this file.
+ * two ever disagree. The figure takes all its numbers from here ({placeholders}
+ * in the copy are filled from these values); the article prose in `pages.ts`
+ * is written by hand and is not covered by that test.
  */
 export const CHANCE = 0.25;
 
@@ -92,14 +93,14 @@ export const pilotCopy: Record<Locale, PilotCopy> = {
     statTitle: "What the test says",
     stats: {
       p: "Permutation p-value",
-      pNote: "199 permutations of the unweighted session mean, not of the pooled 26.5%.",
+      pNote: "{permutations} permutations of the unweighted session mean, not of the pooled {pooled}.",
       mean: "Unweighted session mean",
-      meanNote: "Null mean 24.99%. No significant advantage over chance.",
+      meanNote: "Null mean {nullMean}. No significant advantage over chance.",
       logLoss: "Log loss",
-      logLossNote: "Uniform guessing would give 1.386. The model's confidence is worse than no model.",
+      logLossNote: "Uniform guessing would give {uniform}. The model's confidence is worse than no model.",
     },
     matrixTitle: "Confusion matrix, primary model",
-    matrixNote: "Counts over 200 trials, 50 per word. A decoder that worked would concentrate counts on the diagonal.",
+    matrixNote: "Counts over {total} trials, {perWord} per word. A decoder that worked would concentrate counts on the diagonal.",
     trueLabel: "True word",
     predicted: "Predicted word",
     tableTitle: "The same values as a table",
@@ -128,14 +129,14 @@ export const pilotCopy: Record<Locale, PilotCopy> = {
     statTitle: "Qué dice el contraste",
     stats: {
       p: "Valor p por permutación",
-      pNote: "199 permutaciones de la media no ponderada de las sesiones, no del 26,5 % agrupado.",
+      pNote: "{permutations} permutaciones de la media no ponderada de las sesiones, no del {pooled} agrupado.",
       mean: "Media no ponderada de sesiones",
-      meanNote: "Media nula 24,99 %. Sin ventaja significativa sobre el azar.",
+      meanNote: "Media nula {nullMean}. Sin ventaja significativa sobre el azar.",
       logLoss: "Pérdida logarítmica",
-      logLossNote: "Una predicción uniforme daría 1,386. La confianza del modelo es peor que no tener modelo.",
+      logLossNote: "Una predicción uniforme daría {uniform}. La confianza del modelo es peor que no tener modelo.",
     },
     matrixTitle: "Matriz de confusión, modelo principal",
-    matrixNote: "Recuentos sobre 200 ensayos, 50 por palabra. Un decodificador que funcionase concentraría los recuentos en la diagonal.",
+    matrixNote: "Recuentos sobre {total} ensayos, {perWord} por palabra. Un decodificador que funcionase concentraría los recuentos en la diagonal.",
     trueLabel: "Palabra real",
     predicted: "Palabra predicha",
     tableTitle: "Los mismos valores en una tabla",

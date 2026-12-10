@@ -37,7 +37,7 @@ Reusing the pilot's choices removes every degree of freedom that could be tuned 
 
 - **Estimand:** balanced accuracy on held-out participants, four classes, chance 25%.
 - **Statistic:** unweighted mean of per-participant balanced accuracy (each person counts once, whatever their trial count).
-- **Test:** label permutations within each participant/session/condition block with full pipeline refits; p = (1 + null ≥ observed) / (B + 1); one-sided; α = 0.05; fixed seed recorded in the frozen plan.
+- **Test:** label permutations within each participant/session/condition block with full pipeline refits; p = (1 + null ≥ observed) / (B + 1); one-sided; α = 0.05 (proposed, to confirm); fixed seed recorded in the frozen plan.
 - **Reported regardless of outcome:** every participant's score, pooled confusion counts, macro-F1, log loss and Brier score, the audit table and all controls.
 
 Only this analysis supports a claim. One participant scoring high is not a finding; neither is a control scoring higher or lower than EEG.
@@ -56,7 +56,7 @@ In every case: four instructed words in a laboratory are not free inner speech, 
 
 1. **Permutation count B.** IS-01 used 199. A larger B gives a finer p-value but multiplies run time by the number of folds. Proposal: measure one full refit on the real data volume without looking at scores, then fix B.
 2. **Disk and memory budget.** The NEMAR catalogue lists 24.6 GB for the whole dataset across all conditions; the exact inner-speech subset size comes from the new lock.
-3. **Secondary analysis: per-participant standardization.** Z-scoring a held-out participant's features with their own unlabeled statistics often helps across-subject EEG, but it uses test-participant data. Proposal: keep the strict training-only scaler as primary and report the alternative as a clearly labelled exploratory result, or drop it.
+3. **Secondary analysis: per-participant standardization.** Z-scoring a held-out participant's features with their own unlabeled statistics is an option for across-subject transfer, but it uses test-participant data. Proposal: keep the strict training-only scaler as primary and report the alternative as a clearly labelled exploratory result, or drop it.
 4. **Stopping rule.** One execution of the frozen plan. Any later change of features or model is a new experiment with a new identifier, not a rerun of IS-02.
 
 ## Out of scope

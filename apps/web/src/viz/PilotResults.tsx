@@ -19,6 +19,16 @@ export function PilotResults({ locale }: { locale: Locale }) {
     new Intl.NumberFormat(tag, { style: "percent", minimumFractionDigits: digits, maximumFractionDigits: digits }).format(v);
   const num = (v: number, digits: number) =>
     new Intl.NumberFormat(tag, { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(v);
+  const total = primary.confusion.flat().reduce((a, b) => a + b, 0);
+  const values: Record<string, string> = {
+    permutations: String(primary.permutations),
+    pooled: pct(analyses[0]!.balancedAccuracy),
+    nullMean: pct(primary.nullMean, 2),
+    uniform: num(primary.uniformLogLoss, 3),
+    total: String(total),
+    perWord: String(total / primary.labels.length),
+  };
+  const fill = (text: string) => text.replace(/\{(\w+)\}/g, (_, key: string) => values[key] ?? "");
   const peak = Math.max(...primary.confusion.flat());
 
   return (
@@ -26,20 +36,22 @@ export function PilotResults({ locale }: { locale: Locale }) {
       <div className="pilot__panel card">
         <p className="evidence-label">{t.label}</p>
         <h2 id="pilot-title" className="pilot__title">{t.title}</h2>
-        <div className="pilot__bars" role="img" aria-label={t.axis} style={{ "--chance": `${(CHANCE / SCALE) * 100}%` } as CSSProperties}>
-          <p className="pilot__chance" aria-hidden="true"><span>{t.chance}</span></p>
+        <div className="pilot__bars" style={{ "--chance": `${(CHANCE / SCALE) * 100}%` } as CSSProperties}>
+          <p className="pilot__chance"><span>{t.chance}</span></p>
+          <ul className="pilot__rows" aria-label={t.axis}>
           {analyses.map((row) => (
-            <div className={cx("pilot__row", row.primary && "is-primary")} key={row.id}>
+            <li className={cx("pilot__row", row.primary && "is-primary")} key={row.id}>
               <p className="pilot__name">
                 {t.analysis[row.id]}
                 {row.primary ? <span className="pilot__tag">{t.primaryTag}</span> : null}
                 <span className="pilot__n">{row.n} {t.trials}</span>
               </p>
-              <div className="pilot__track"><span className="pilot__bar" style={{ width: `${(row.balancedAccuracy / SCALE) * 100}%` }} /></div>
+              <div className="pilot__track" aria-hidden="true"><span className="pilot__bar" style={{ width: `${(row.balancedAccuracy / SCALE) * 100}%` }} /></div>
               <p className="pilot__value">{pct(row.balancedAccuracy)}</p>
-            </div>
+            </li>
           ))}
-          <p className="pilot__axis" aria-hidden="true"><span>0</span><span>10</span><span>20</span><span>30</span><span>40%</span></p>
+          </ul>
+          <p className="pilot__axis" aria-hidden="true">{[0, 10, 20, 30, 40].map((tick) => <span key={tick} style={{ left: `${(tick / (SCALE * 100)) * 100}%` }}>{tick}{tick === 40 ? "%" : ""}</span>)}</p>
         </div>
         <figcaption className="pilot__note">{t.note}</figcaption>
       </div>
@@ -48,9 +60,9 @@ export function PilotResults({ locale }: { locale: Locale }) {
         <section className="pilot__panel card" aria-labelledby="pilot-test">
           <h3 id="pilot-test" className="pilot__subtitle">{t.statTitle}</h3>
           <dl className="pilot__stats">
-            <div><dt>{t.stats.p}</dt><dd className="pilot__figure">p = {num(primary.pValue, 2)}</dd><dd>{t.stats.pNote}</dd></div>
-            <div><dt>{t.stats.mean}</dt><dd className="pilot__figure">{pct(primary.sessionMean, 2)}</dd><dd>{t.stats.meanNote}</dd></div>
-            <div><dt>{t.stats.logLoss}</dt><dd className="pilot__figure">{num(primary.logLoss, 3)}</dd><dd>{t.stats.logLossNote}</dd></div>
+            <div><dt>{t.stats.p}</dt><dd className="pilot__figure">p = {num(primary.pValue, 2)}</dd><dd>{fill(t.stats.pNote)}</dd></div>
+            <div><dt>{t.stats.mean}</dt><dd className="pilot__figure">{pct(primary.sessionMean, 2)}</dd><dd>{fill(t.stats.meanNote)}</dd></div>
+            <div><dt>{t.stats.logLoss}</dt><dd className="pilot__figure">{num(primary.logLoss, 3)}</dd><dd>{fill(t.stats.logLossNote)}</dd></div>
           </dl>
           <h3 className="pilot__subtitle mt-8">{t.sessionsTitle}</h3>
           <ul className="pilot__sessions">
@@ -84,7 +96,7 @@ export function PilotResults({ locale }: { locale: Locale }) {
               </tbody>
             </table>
           </div>
-          <p className="pilot__note">{t.matrixNote}</p>
+          <p className="pilot__note">{fill(t.matrixNote)}</p>
         </section>
       </div>
 
